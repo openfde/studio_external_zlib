@@ -1,3 +1,23 @@
+<<<<<<< PATCH SET (98041a Enable the other optimizations.)
+srcs_opt = [
+    "adler32_simd.c",
+    // See https://chromium-review.googlesource.com/749732.
+    "contrib/optimizations/inffast_chunk.c",
+    "contrib/optimizations/inflate.c",
+    // This file doesn't build for non-neon, so it can't be in the main srcs.
+    "cpu_features.c",
+    "crc32_simd.c",
+||||||| BASE
+srcs_opt = [
+    "adler32_simd.c",
+    // See https://chromium-review.googlesource.com/749732.
+// TODO: causes `atest org.apache.harmony.tests.java.util.zip.DeflaterTest` failures.
+//    "contrib/optimizations/inffast_chunk.c",
+//    "contrib/optimizations/inflate.c",
+    // This file doesn't build for non-neon, so it can't be in the main srcs.
+    "cpu_features.c",
+    "crc32_simd.c",
+=======
 package {
     default_applicable_licenses: ["external_zlib_license"],
 }
@@ -30,14 +50,51 @@ cflags_shared = [
     "-Wno-deprecated-non-prototype",
     "-Wno-unused",
     "-Wno-unused-parameter",
+>>>>>>> BASE      (f8d05f Mark 24Q4 as merged in aosp-main-future)
 ]
 
 cflags_arm = [
+<<<<<<< PATCH SET (98041a Enable the other optimizations.)
+    // Since we're building for the platform, we claim to be Linux rather than
+    // Android so we use getauxval() directly instead of the NDK
+    // android_getCpuFeatures which isn't available to us anyway.
+    "-DARMV8_OS_LINUX",
+    // Testing with zlib_bench shows -O3 is a win for ARM but a bit of a wash
+    // for x86, so match the BUILD file in only enabling this for ARM.
+    "-O3",
+]
+cflags_arm_neon = [
+    // We no longer support non-Neon platform builds, but the NDK only has one
+    // libz.a that needs to work for non-Neon too.
+||||||| BASE
+    // Since we're building for the platform, we claim to be Linux rather than
+    // Android so we use getauxval() directly instead of the NDK
+    // android_getCpuFeatures which isn't available to us anyway.
+    "-DARMV8_OS_LINUX",
+    // Testing with zlib_bench shows -O3 is a win for ARM but a bit of a wash
+    // for x86, so match the BUILD file in only enabling this for ARM.
+    "-O3",
+]
+cflags_arm_neon = [
+    // We no longer support non-Neon platform builds, but the NDK just has one libz.
+=======
     // Even the NDK dropped non-neon support in r24.
+>>>>>>> BASE      (f8d05f Mark 24Q4 as merged in aosp-main-future)
     "-DADLER32_SIMD_NEON",
+<<<<<<< PATCH SET (98041a Enable the other optimizations.)
+    "-DINFLATE_CHUNK_SIMD_NEON",
+    // HWCAP_CRC32 is checked at runtime, so it's okay to turn crc32
+    // acceleration on for both 32- and 64-bit.
+||||||| BASE
+// TODO: causes `atest org.apache.harmony.tests.java.util.zip.DeflaterTest` failures.
+//    "-DINFLATE_CHUNK_SIMD_NEON",
+    // HWCAP_CRC32 is checked at runtime, so it's okay to turn crc32
+    // acceleration on for both 32- and 64-bit.
+=======
     // HWCAP_CRC32 is checked at runtime, so it's okay to enable crc32
     // acceleration for both 64-bit and 32-bit (which may be armv7, at
     // least for NDK users).
+>>>>>>> BASE      (f8d05f Mark 24Q4 as merged in aosp-main-future)
     "-DCRC32_ARMV8_CRC32",
     // TODO: DINFLATE_CHUNK_SIMD_NEON causes `atest org.apache.harmony.tests.java.util.zip.DeflaterTest` failures.
     // "-DINFLATE_CHUNK_SIMD_NEON",
@@ -56,6 +113,28 @@ cflags_riscv64 = [
 cflags_x86 = [
     // See ARMV8_OS_LINUX above.
     "-DX86_NOT_WINDOWS",
+<<<<<<< PATCH SET (98041a Enable the other optimizations.)
+    // Android's x86/x86-64 ABI includes SSE2 and SSSE3.
+    "-DADLER32_SIMD_SSSE3",
+    "-DINFLATE_CHUNK_SIMD_SSE2",
+    // TODO: ...but the host build system defaults don't match our official ABI.
+    "-mssse3",
+    // PCLMUL isn't in the ABI, but it won't actually be used unless CPUID
+    // reports that the processor really does have the instruction.
+    "-mpclmul",
+    "-DCRC32_SIMD_SSE42_PCLMUL",
+||||||| BASE
+    // Android's x86/x86-64 ABI includes SSE2 and SSSE3.
+    "-DADLER32_SIMD_SSSE3",
+// TODO: see arm above.
+//    "-DINFLATE_CHUNK_SIMD_SSE2",
+    // TODO: ...but the host build system defaults don't match our official ABI.
+    "-mssse3",
+    // PCLMUL isn't in the ABI, but it won't actually be used unless CPUID
+    // reports that the processor really does have the instruction.
+    "-mpclmul",
+    "-DCRC32_SIMD_SSE42_PCLMUL",
+=======
     // Android's host CPU feature requirements are *lower* than the
     // corresponding device CPU feature requirements, so it's easier to just
     // say "no SIMD for you" rather than specificially disable SSSE3.
@@ -63,6 +142,7 @@ cflags_x86 = [
     // data on how many Studio users have CPUs that don't make the grade...
     // https://issuetracker.google.com/171235570
     "-DCPU_NO_SIMD",
+>>>>>>> BASE      (f8d05f Mark 24Q4 as merged in aosp-main-future)
 ]
 cflags_x86_64 = cflags_x86 + ["-DINFLATE_CHUNK_READ_64LE"]
 
@@ -113,6 +193,42 @@ cc_defaults {
     cflags: cflags_shared,
     stl: "none",
     export_include_dirs: ["."],
+<<<<<<< PATCH SET (98041a Enable the other optimizations.)
+    srcs: [
+        "adler32.c",
+        "compress.c",
+        "crc32.c",
+        "deflate.c",
+        "gzclose.c",
+        "gzlib.c",
+        "gzread.c",
+        "gzwrite.c",
+        "infback.c",
+        "inffast.c",
+        "inftrees.c",
+        "trees.c",
+        "uncompr.c",
+        "zutil.c",
+    ],
+||||||| BASE
+    srcs: [
+        "adler32.c",
+        "compress.c",
+        "crc32.c",
+        "deflate.c",
+        "gzclose.c",
+        "gzlib.c",
+        "gzread.c",
+        "gzwrite.c",
+        "infback.c",
+        "inffast.c",
+        "inflate.c",
+        "inftrees.c",
+        "trees.c",
+        "uncompr.c",
+        "zutil.c",
+    ],
+=======
 
     host_supported: true,
     native_bridge_supported: true,
@@ -122,6 +238,7 @@ cc_defaults {
     ramdisk_available: true,
     vendor_ramdisk_available: true,
     recovery_available: true,
+>>>>>>> BASE      (f8d05f Mark 24Q4 as merged in aosp-main-future)
 
     arch: {
         arm: {
