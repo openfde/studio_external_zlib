@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7031a77e_85564729",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2021-10-15T21:16:49Z",
+      "side": 1,
+      "message": "Assuming we\u0027re OK with this CL, I\u0027ll also submit http://cl/401083426, which adds this repository to Python Kokoro builds on Windows.\n\nFor anyone unfamiliar with Kokoro: My piper CL would enable Kokoro presubmit testing for the CMakeLists.txt file. A CL uploaded to this repo would trigger a Windows Python build. Kokoro would report Sponge links with build log output, and then vote CR-1 or CR+1. e.g.:\n\nhttps://android-review.googlesource.com/c/platform/external/ninja/+/1849233/4#message-c9dcf698c3ea45612bf3061279a0691e73e068bc\n\nThe Kokoro build runs on Windows itself, so it\u0027s easy to use MSVC and CMake, but I don\u0027t think I can use the existing Soong bp file. I *could* use the BUILD.gn file, but I don\u0027t think we have gn in the AOSP tree? Maybe Bazel will become an option eventually.\n",
+      "revId": "263af7d2b6852bb04ca49cd6dd575ac5ec5cbea0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
