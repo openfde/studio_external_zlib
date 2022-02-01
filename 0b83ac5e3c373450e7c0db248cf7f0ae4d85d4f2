@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "da29afde_c1346388",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-02-01T23:56:54Z",
+      "side": 1,
+      "message": "shouldn\u0027t you be using this via the ndk, since it\u0027s ndk api? what are you doing that means you can\u0027t use that (and why isn\u0027t that a bad idea)?",
+      "revId": "0b83ac5e3c373450e7c0db248cf7f0ae4d85d4f2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
