@@ -207,6 +207,7 @@ cc_library {
         ],
         symbol_file: "libz.map.txt",
     },
+    min_sdk_version: "30",
 }
 
 // A more stable build of libz. Build configuration of this library should be
