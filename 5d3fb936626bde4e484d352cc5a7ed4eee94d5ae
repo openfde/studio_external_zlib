@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72620526_30ae90c6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1268571
+      },
+      "writtenOn": "2022-03-25T00:06:42Z",
+      "side": 1,
+      "message": "PTAL. Had to fix build error in with a cflag in Android.bp",
+      "revId": "5d3fb936626bde4e484d352cc5a7ed4eee94d5ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
