@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca6fbd93_e51087f6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-04-12T16:11:56Z",
+      "side": 1,
+      "message": "Yep, looks good.\n\nI\u0027ve added this macros in Chromium\u0027s zlib precisely for this kind of situation (i.e. need to have binary/compressed content compatibility with canonical zlib).\n\nTo avoid divergence from Chroimum\u0027s zlib, do you feel this change in insert_string.h should be landed there?\n\n",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bd3c7f6c_fd05e8df",
