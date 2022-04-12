@@ -112,6 +112,7 @@ local INLINE Pos insert_string(deflate_state* const s, const Pos str) {
  * Note: the generated compressed output is a valid DEFLATE stream but will
  * differ from vanilla zlib output ...
  */
+#ifndef DISABLE_SIMD_OPTIMIZE
 #if defined(CHROMIUM_ZLIB_NO_CASTAGNOLI)
 /* ... so this build-time option can used to disable the SIMD symbol hasher
  * if matching vanilla zlib DEFLATE output is required.
@@ -122,6 +123,7 @@ local INLINE Pos insert_string(deflate_state* const s, const Pos str) {
 #elif defined(TARGET_CPU_WITH_CRC) && defined(CRC32_ARMV8_CRC32)
   if (arm_cpu_enable_crc32)
     return insert_string_simd(s, str);
+#endif
 #endif
   return insert_string_c(s, str);
 }
