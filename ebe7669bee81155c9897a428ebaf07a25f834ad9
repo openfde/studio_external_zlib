@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "0589541f_bd7d2be2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-04-12T16:30:49Z",
+      "side": 1,
+      "message": "It should be enough. How is it being tested?",
+      "parentUuid": "5aeb252d_63006db3",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bd3c7f6c_fd05e8df",
         "filename": "Android.bp",
         "patchSetId": 2
