@@ -210,19 +210,25 @@ cc_library {
 }
 
 // A more stable build of libz. Build configuration of this library should be
-// the same for different targets. This is only used by imgdiff.
-
+// the same for different targets. This is only used by OTA tools such as imgdiff and updater.
 cc_library {
     name: "libz_stable",
     visibility: [
         "//bootable/recovery/applypatch",
         "//bootable/recovery/tests",
+        "//bootable/recovery/updater",
     ],
     cflags: [
         // We do support hidden visibility, so turn that on.
         "-DHAVE_HIDDEN",
         // We do support const, so turn that on.
         "-DZLIB_CONST",
+        // When using imgdiff to build OTA packages, compressing files
+        // and compressing files in updater may produce different results,
+        // resulting in incremental upgrade failure.
+        // Problem is the {host,device} chromium zlib are using different hash functions.
+        // Fix: make chromium use the same hash in the host,client parts of the updating system.
+        "-DUSE_ZLIB_RABIN_KARP_ROLLING_HASH",
         // Enable -O3 as per chromium
         "-O3",
         "-Wall",
