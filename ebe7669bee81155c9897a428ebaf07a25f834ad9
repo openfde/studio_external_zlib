@@ -37,6 +37,42 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "5aeb252d_63006db3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-12T16:18:43Z",
+      "side": 1,
+      "message": "luoqiangwei1: is -DCHROMIUM_ZLIB_NO_CASTAGNOLI not sufficient? do we actually need a new #define?",
+      "parentUuid": "ca6fbd93_e51087f6",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c76177b4_c1730fd8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-12T16:18:43Z",
+      "side": 1,
+      "message": "no, like the comment says, this is the copy of zlib that\u0027s only used for OTAs.",
+      "parentUuid": "e1f95849_9cc9cccf",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bd3c7f6c_fd05e8df",
         "filename": "Android.bp",
         "patchSetId": 2
