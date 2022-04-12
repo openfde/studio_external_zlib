@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bd3c7f6c_fd05e8df",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-12T15:52:00Z",
+      "side": 1,
+      "message": "probably worth fixing this comment.\n\n\"This is only used by OTA tools such as imgdiff and updater.\"",
+      "range": {
+        "startLine": 213,
+        "startChar": 35,
+        "endLine": 213,
+        "endChar": 63
+      },
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "453368e4_5db018eb",
         "filename": "contrib/optimizations/insert_string.h",
         "patchSetId": 2
