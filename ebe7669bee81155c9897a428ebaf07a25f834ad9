@@ -106,6 +106,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f554ffd9_a33413b0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-04-13T20:14:48Z",
+      "side": 1,
+      "message": "I got a question though: is it possible to use Chromium\u0027s zlib on both IA-64 and arm64?\n\nI\u0027m assuming that IA-64 would be a server (maybe x86?) distributing files to devices (arm64)?\n",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bd3c7f6c_fd05e8df",
