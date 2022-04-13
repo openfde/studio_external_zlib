@@ -131,6 +131,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "18f1a69a_9eaf62ab",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-13T05:53:50Z",
+      "side": 1,
+      "message": "Hello, I want to ask a question. After defining CHROMIUM_ZLIB_NO_CASTAGNOLI, \u0027(;)\u0027 It will lead to compilation errors. Put a \u0027(;)\u0027 here Is there any special use?\n\nerror message:\n\nexternal/zlib/contrib/optimizations/insert_string.h:118:6: error: expected expression\n */ (;) /* FALLTHOUGH */\n     ^\nexternal/zlib/contrib/optimizations/insert_string.h:118:7: error: expected expression\n */ (;) /* FALLTHOUGH */",
+      "parentUuid": "d0be0cab_d8ee2a19",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "453368e4_5db018eb",
         "filename": "contrib/optimizations/insert_string.h",
         "patchSetId": 2
