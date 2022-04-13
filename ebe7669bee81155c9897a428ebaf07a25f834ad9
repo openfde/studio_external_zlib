@@ -123,6 +123,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "e800cf07_15130cb0",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-04-13T20:25:54Z",
+      "side": 1,
+      "message": "The reason I\u0027m asking is that right now we are in the middle of syncing back Chromium\u0027s zlib with canonical zlib 1.2.12 (that featured some changes quite a few files like trees.c and etc).\n\nI just double checked and it seems that in current ToT, disabling the use of Castagnogli *doesn\u0027t* seem to produce the same compressed content as vanila zlib 1.2.11.\n\nIt is interesting though that the use of a better hashing function improves slightly the compression ratio (53354 ToT vs 53578 system\u0027s zlib):\n\n-rw-r--r--  1 adenilson adenilson 409600 Apr 13 13:17 original_html_x_4\n-rw-rw-r--  1 adenilson adenilson  53391 Apr 13 13:05 output_disabled.gz\n-rw-r--r--  1 adenilson adenilson  53578 Apr 13 13:02 output_system_gzip.gz\n-rw-rw-r--  1 adenilson adenilson  53354 Apr 13 13:01 output_tot.gz\n\n\nI verified the *decompressed* result and it is a match on all files.\nadenilson@chrome-monster:~/chromium/src/out/Release/OTA_files$ gunzip *gz\nadenilson@chrome-monster:~/chromium/src/out/Release/OTA_files$ sha1sum *\nd45d53de3e2c008edd778a3ce394b7b0f76cd37d  original_html_x_4\nd45d53de3e2c008edd778a3ce394b7b0f76cd37d  output_disabled\nd45d53de3e2c008edd778a3ce394b7b0f76cd37d  output_system_gzip\nd45d53de3e2c008edd778a3ce394b7b0f76cd37d  output_tot",
+      "parentUuid": "f554ffd9_a33413b0",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "bd3c7f6c_fd05e8df",
