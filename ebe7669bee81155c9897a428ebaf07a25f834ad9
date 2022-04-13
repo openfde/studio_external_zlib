@@ -149,6 +149,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "bdd929ed_c14cfb72",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-13T17:12:29Z",
+      "side": 1,
+      "message": "seems like a typo to me, but i\u0027ve asked on the original upstream code review in case i\u0027m missing something (and because we\u0027ll need them to fix it anyway) https://chromium-review.googlesource.com/c/chromium/src/+/2148893/9/third_party/zlib/contrib/optimizations/insert_string.h#114",
+      "parentUuid": "18f1a69a_9eaf62ab",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "453368e4_5db018eb",
         "filename": "contrib/optimizations/insert_string.h",
         "patchSetId": 2
