@@ -167,6 +167,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "cace0771_8740761a",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-04-13T19:52:33Z",
+      "side": 1,
+      "message": "Indeed, it seems to be a regression.\n\nCould you please help me verify if this patch fixes the issue?\nhttps://gist.github.com/Adenilson/0816fae359422347fec36b89e8a5f5fe",
+      "parentUuid": "bdd929ed_c14cfb72",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "453368e4_5db018eb",
         "filename": "contrib/optimizations/insert_string.h",
         "patchSetId": 2
