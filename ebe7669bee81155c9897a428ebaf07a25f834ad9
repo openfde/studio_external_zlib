@@ -313,6 +313,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6c9478bd_6741a0db",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-04-14T16:13:07Z",
+      "side": 1,
+      "message": "@Luo: if the proposed change above helps to solve the issue you guys are facing, I will go ahead and land it on Chromium\u0027s zlib.\n\n@Noel: are you fine with this? We could after finishing the sync with zlib 1.2.12 to implement the changes required to align the behavior of x86 x ARM as we discussed yesterday.",
+      "parentUuid": "420d2d04_c0d89c1d",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "453368e4_5db018eb",
