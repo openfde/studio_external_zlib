@@ -331,6 +331,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "892d8059_8a5879bb",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-14T16:16:04Z",
+      "side": 1,
+      "message": "(note that noel\u0027s not on this change; he\u0027s only on the chromium.org one, so you\u0027re unlikely to get an answer from him here :-) )",
+      "parentUuid": "6c9478bd_6741a0db",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "453368e4_5db018eb",
