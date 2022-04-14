@@ -143,6 +143,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "3d3d6ea1_10dbc50e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-14T04:29:08Z",
+      "side": 1,
+      "message": "\u003e I got a question though: is it possible to use Chromium\u0027s zlib on both IA-64 and arm64?\n\u003e \n\u003e I\u0027m assuming that IA-64 would be a server (maybe x86?) distributing files to devices (arm64)?\n\nyes, i think that\u0027s exactly the common use case. +zhangkelvin for a canonical answer.",
+      "parentUuid": "e800cf07_15130cb0",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "bd3c7f6c_fd05e8df",
         "filename": "Android.bp",
         "patchSetId": 2
