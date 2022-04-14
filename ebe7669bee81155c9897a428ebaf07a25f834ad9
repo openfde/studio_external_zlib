@@ -403,6 +403,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "ea9c763e_15f3b049",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-14T17:40:40Z",
+      "side": 1,
+      "message": "SGTM.  @Elliot Came From the excellent work of Rabin and Karp for their day.",
+      "parentUuid": "0d59feb8_fc6804c0",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "453368e4_5db018eb",
