@@ -200,6 +200,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "df423152_ee6cc959",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-14T10:01:42Z",
+      "side": 1,
+      "message": "Now it has been modified",
+      "parentUuid": "bd3c7f6c_fd05e8df",
+      "range": {
+        "startLine": 213,
+        "startChar": 35,
+        "endLine": 213,
+        "endChar": 63
+      },
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0be0cab_d8ee2a19",
@@ -267,6 +291,24 @@
       "side": 1,
       "message": "Indeed, it seems to be a regression.\n\nCould you please help me verify if this patch fixes the issue?\nhttps://gist.github.com/Adenilson/0816fae359422347fec36b89e8a5f5fe",
       "parentUuid": "bdd929ed_c14cfb72",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "420d2d04_c0d89c1d",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-14T10:01:42Z",
+      "side": 1,
+      "message": "If use this repair patch, it can be used normally.",
+      "parentUuid": "cace0771_8740761a",
       "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
