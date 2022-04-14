@@ -34,6 +34,23 @@
       "parentUuid": "b5aa2791_2885a0a4",
       "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "baaf6b7d_99193c21",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-04-14T18:03:27Z",
+      "side": 1,
+      "message": "I have a few remarks that I feel should be addressed in the future concerning how OTA updates works:\n\na) It is a bit (pun intended) concerning that it seems that OTA expects a matching compressed payload between say what was generated on the mobile device vs what is being delivered from a x86 server. Because it implies that both would be locked in the same zlib version/fork.\n\nA bit of history: between zlib 1.2.8 and 1.2.11 there were a few changes on the compression code that yielded diverging compressed files being created when compared to the previous release. The point here is that there is *no warranty* that there will be some sort of \u0027binary compressed\u0027 compatibility between releases.\n\nI recall that the App store guys run into this trap (i.e. assuming \u0027binary compatibility\u0027 on compressed content) and faced issues when they upgraded from 1.2.8 to 1.2.11 i.e. their code stopped working.\n\nI\u0027m aware that some important zlib forks (e.g. Cloudflare) is still locked on zlib 1.2.8 (and it seems that AWS is using Cloudflare\u0027s zlib with added Chromium\u0027s zlib optimizations on top).\n\nOn Chromium side, we are moving towards syncing with zlib 1.2.12 (about 70% there) and it seems that some Linux distros are still running a 1.2.11 with security patches for a recently discovered CVE (https://nvd.nist.gov/vuln/detail/CVE-2018-25032).\n\nThese are potentially important data points to consider.\n\nChromium\u0027s zlib can decompress gzip data in a modern Android device (say pixel 6) at rates of 500MB/s to 1.1GB/s depending on the content\u0027s compression ratio.\n\nOur highly optimized CRC-32 checksum can hash data at 12GB/s (or more) in a similar device.\n\nI have the impression the bottleneck here would be the networking download speed.\n\nWould it be possible to simply compare the *decompressed* content instead of relying on a matching compressed content (I guess that would imply changes on imgdiff and updater)?\n\nb) The latest release of 1.2.12 has a few changes that may (or not, I still got to  confirm) fall into a similar situation. What happens if the server is still running on 1.2.11 and the device is running on 1.2.12? Or the other way around?\n\nc) While we don\u0027t address \u0027a\u0027, is there an easy way to test our changes in Chromium\u0027s zlib to avoid breaking the OTA user case?\n\nAOSP together with V8 and node.js are the most important users of Chromium\u0027s zlib downstream and I would love to avoid breaking user cases when we change stuff in our repo.\n\nIdeally, we should have a utest that would cover this scenario.\n:-)\n",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
