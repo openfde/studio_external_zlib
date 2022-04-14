@@ -421,6 +421,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "fa6ad14d_f00b071b",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-14T17:53:46Z",
+      "side": 1,
+      "message": "If we can make this work, then next step is remove chromium zlib/fill_window_see.c and integrate SIMD into zlib/fill_window.c.  Something like:\n\n+/* slide_hash_simd.h\n+ *\n+ * Copyright 2022 The Chromium Authors. All rights reserved.\n+ * Use of this source code is governed by a BSD-style license that can be\n+ * found in the Chromium source repository LICENSE file.\n+ */\n+\n+#ifndef SLIDE_HASH_SIMD_H\n+#define SLIDE_HASH_SIMD_H\n+\n+#ifndef INLINE\n+#if defined(_MSC_VER) \u0026\u0026 !defined(__clang__)\n+#define INLINE __inline\n+#else\n+#define INLINE inline\n+#endif\n+#endif\n+\n+#if defined(DEFLATE_SLIDE_HASH_SSE2)\n+\n+#include \u003cemmintrin.h\u003e  /* SSE2 */\n+\n+#define Z_SLIDE_INIT_SIMD(wsize) _mm_set1_epi16((ush)(wsize))\n+\n+#define Z_SLIDE_HASH_SIMD(table, size, vector_wsize) \\\n+    for (const Posf* const end \u003d table + size; table !\u003d end;) { \\\n+        __m128i v0 \u003d _mm_loadu_si128((__m128i *)(table + 0)); \\\n+        v0 \u003d _mm_subs_epu16(v0, vector_wsize); \\\n+        _mm_storeu_si128((__m128i *)(table + 0), v0); \\\n+        table +\u003d 8; \\\n+    }\n+\n+typedef __m128i z_vec128i_t;\n+\n+#elif defined(DEFLATE_SLIDE_HASH_NEON)\n+\n+#include \u003carm_neon.h\u003e  /* NEON */\n+\n+#define Z_SLIDE_INIT_SIMD(wsize) vdupq_n_u16((ush)(wsize))\n+\n+#define Z_SLIDE_HASH_SIMD(table, size, vector_wsize) \\\n+    for (const Posf* const end \u003d table + size; table !\u003d end;) { \\\n+        uint16x8_t v0 \u003d vld1q_u16(table + 0); \\\n+        uint16x8_t v8 \u003d vld1q_u16(table + 8); \\\n+        v0 \u003d vqsubq_u16(v0, vector_wsize); \\\n+        v8 \u003d vqsubq_u16(v8, vector_wsize); \\\n+        vst1q_u16(table + 0, v0); \\\n+        vst1q_u16(table + 8, v8); \\\n+        table +\u003d 8 + 8; \\\n+    }\n+\n+typedef uint16x8_t z_vec128i_t;\n+\n+#else\n+\n+#error slide_hash_simd is not defined for your build target\n+\n+#endif\n+\n+/* \u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\u003d\n+ * Slide the hash table when sliding the window down (could be avoided with 32\n+ * bit values at the expense of memory usage). We slide even when level \u003d\u003d 0 to\n+ * keep the hash table consistent if we switch back to level \u003e 0 later.\n+ */\n+local INLINE void slide_hash_simd(\n+    Posf *head, Posf *prev, const uInt w_size, const uInt hash_size) {\n+    /*\n+     * The SIMD implementation of the hash table slider assumes:\n+     * 1. hash chain offset is 2 bytes. Should be true as Pos is \"ush\" type.\n+     */\n+    Assert(sizeof(Pos) \u003d\u003d 2, \"Pos type size error: should be 2 bytes\");\n+    Assert(sizeof(ush) \u003d\u003d 2, \"ush type size error: should be 2 bytes\");\n+\n+    Assert(hash_size \u003d\u003d (ush)hash_size, \"Hash table size error\");\n+    Assert(w_size \u003d\u003d (ush)w_size, \"Prev table size error\");\n+\n+    /*\n+     * 2. The hash \u0026 prev table sizes are a multiple of 32 bytes (256 bits).\n+     */\n+    Assert(!((hash_size * sizeof(head[0])) \u0026 (32 - 1)),\n+        \"Hash table size error: should be a multiple of 32 bytes\");\n+    Assert(!((w_size * sizeof(prev[0])) \u0026 (32 - 1)),\n+        \"Prev table size error: should be a multiple of 32 bytes\");\n+\n+    const z_vec128i_t vec_wsize \u003d Z_SLIDE_INIT_SIMD(w_size);\n+\n+    Z_SLIDE_HASH_SIMD(head, hash_size, vec_wsize);\n+#ifndef FASTEST\n+    Z_SLIDE_HASH_SIMD(prev, w_size, vec_wsize);\n+#endif\n+\n+}\n+\n+#undef Z_SLIDE_HASH_SIMD\n+#undef Z_SLIDE_INIT_SIMD\n+\n+#endif  /* SLIDE_HASH_SIMD_H */",
+      "parentUuid": "ea9c763e_15f3b049",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "453368e4_5db018eb",
