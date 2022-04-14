@@ -349,6 +349,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "257be029_c3c3b5a1",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-14T16:44:20Z",
+      "side": 1,
+      "message": "Well, you just never know your luck 😊 \n\nI believe that, based on our group discussions on crrev.com [1] that setting this chromium zlib build flag\n\n  CHROMIUM_ZLIB_NO_CASTAGNOLI\n  \nmight work with Android imagediff/updater on ARM.  Nothing like testing a theory, to test/verify that it so.  So do please continue, let\u0027s try and fix.\n\n[1] https://chromium-review.googlesource.com/c/chromium/src/+/2148893\n\n----\n\nIf I had an improvement suggestion, it would be name CHROMIUM_ZLIB_NO_CASTAGNOLI itself. It\u0027s CPU architectural, when what it means is to use zlib Rabin-Karp and\nbit-stream compat with canonical upstream zlib since it is Rabin-Karp.\n\nUSE_ZLIB_RABIN_KARP_ROLLING_HASH might be nice, and equally easy find in a google web search ...\n\n`+/**\n+ * Some applications need to match zlib DEFLATE output exactly: use the zlib\n+ * default Rabin-Karp rolling hash [1,2] in that case.\n+ *\n+ *  [1] For a description of the Rabin and Karp algorithm, see \"Algorithms\"\n+ *      book by R. Sedgewick, Addison-Wesley, p252.\n+ *  [2] https://www.euccas.me/zlib/#zlib_rabin_karp and also \"rolling hash\"\n+ *      https://en.wikipedia.org/wiki/Rolling_hash\n+ */\n+#ifdef CHROMIUM_ZLIB_NO_CASTAGNOLI\n+#define USE_ZLIB_RABIN_KARP_ROLLING_HASH\n+#endif`\n\nSure we can do that later, so do please continue. I am good with this CL.",
+      "parentUuid": "892d8059_8a5879bb",
+      "revId": "ebe7669bee81155c9897a428ebaf07a25f834ad9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "453368e4_5db018eb",
