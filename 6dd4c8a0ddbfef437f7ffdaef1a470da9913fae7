@@ -138,6 +138,24 @@
       "parentUuid": "ccedf520_e0a649a9",
       "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ae90ae15_2b13d436",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2022-04-19T20:11:55Z",
+      "side": 1,
+      "message": "\u003e Would it be possible to simply compare the *decompressed* content\n\nIn order to compare on decompressed content, we need to be able to compress the content back and get the same compressed bytes. If we totally ignore the fact that some data are compressed and just run diffing on compressed bytes, we would no longer have dependency on zlib stability, but OTA size in non-AB will regress by a __A LOT__ .",
+      "parentUuid": "68f74269_20a19fed",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
