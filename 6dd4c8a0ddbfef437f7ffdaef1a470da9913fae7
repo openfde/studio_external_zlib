@@ -103,6 +103,23 @@
       "message": "Tentative patch on Chromium\u0027s zlib:\nhttps://chromium-review.googlesource.com/c/chromium/src/+/3587609",
       "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ccedf520_e0a649a9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-19T04:42:00Z",
+      "side": 1,
+      "message": "Probably gonna need some data integrity checking to show that chrome zlib DEFLATE output (compression) matches canonical zlib DEFLATE output. zlib_bench could help with that, so sent a patch \n\n  https://chromium-review.googlesource.com/3591994\n\nto add compressed data integrity --check option.  Idea is build zlib_bench (1) per usual from a chrome (or android) checkout so it uses chromium zlib.\n\nNext, build zlib_bench (2) externally agains the system (canonical) zlib [1]. Then write a script to run these ${ZLIB_BENCH} with the --check option\n\n  for type in gzip zlib raw; do\n    for level in $(seq 1 9); do\n      ${ZLIB_BENCH} ${type} --compression ${level} --check ~/snappy/testdata/*\n    done\n  done\n\nusing the snappy/testdata corpora in this example, and compare the results.\n\n[1] https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/bench/zlib_bench.cc;l\u003d15-19;drc\u003db4ef756d3204cc05972cea9b61f61e8927577e94\n",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
