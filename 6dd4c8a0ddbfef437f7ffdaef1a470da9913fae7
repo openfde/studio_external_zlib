@@ -156,6 +156,24 @@
       "parentUuid": "68f74269_20a19fed",
       "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f575d87e_e832eb2d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-19T20:25:08Z",
+      "side": 1,
+      "message": "note also that (aiui) this is only on the _deprecated_ OTA path. it\u0027s more likely that we\u0027d _remove_ it in Android U next year than do any significant work on it.\n\n(is that true for Android Go too?)",
+      "parentUuid": "ae90ae15_2b13d436",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
