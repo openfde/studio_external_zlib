@@ -252,6 +252,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "f045838a_501a8f07",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-20T12:51:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "e0339284_640513f0",
+      "range": {
+        "startLine": 228,
+        "startChar": 53,
+        "endLine": 229,
+        "endChar": 74
+      },
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "5a03c4c5_68018a20",
@@ -265,6 +289,30 @@
       "writtenOn": "2022-04-20T10:42:47Z",
       "side": 1,
       "message": "Let\u0027s change \u003d\u003e \"-DUSE_ZLIB_RABIN_KARP_ROLLING_HASH\" please.",
+      "range": {
+        "startLine": 230,
+        "startChar": 10,
+        "endLine": 230,
+        "endChar": 38
+      },
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ca883aee_0af1a813",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-20T12:51:41Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5a03c4c5_68018a20",
       "range": {
         "startLine": 230,
         "startChar": 10,

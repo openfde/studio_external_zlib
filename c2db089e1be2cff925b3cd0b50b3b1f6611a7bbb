@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e8582dcf_0025c619",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-20T12:51:41Z",
+      "side": 1,
+      "message": "AOSP compiled successfully.\n\nUse command: make target-files-package",
+      "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
