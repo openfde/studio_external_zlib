@@ -249,6 +249,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "2f23c102_40a384ff",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-20T16:53:52Z",
+      "side": 1,
+      "message": "Also updated crbug.com/1316541 with questions about the SIMD crc32 hashes on ARM Intel. Are they exactly same (CRC32-C)?  Might be ...",
+      "parentUuid": "61fc76bd_628f0500",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0339284_640513f0",
         "filename": "Android.bp",
         "patchSetId": 3
