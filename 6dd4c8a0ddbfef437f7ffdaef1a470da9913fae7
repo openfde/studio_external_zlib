@@ -191,6 +191,42 @@
       "message": "(let me know when the build fix is in upstream chromium zlib so i can sync AOSP... ideally tomorrow to make our lives easier with the automerger for T :-( )",
       "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "828d75be_9f6e0b73",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-20T10:31:19Z",
+      "side": 1,
+      "message": "zlib_bench is for chrome zlib OWNERS to use.\n\n\u003e using the \"same\" libz on host and device\n\nSo chromium zlib on both sides, \"hermetic and all\", as you say.  If I can assume that as a given condition ...\n\n\u003e Our problem is when we build for x86-64 to run on the host, and that doesn\u0027t agree with the _same_ source built for arm64 to run on the device.\n\nThe best, most succinct description of the problem.  This problem is because the SIMD accelerated \"crc32\" hash chromium zlib uses, differs on ARM and Intel [1].\n\n... the fix, assuming chromium zlib on both sides \"hermitic\", is to use the same hash on both sides. The Rabin-Karp hash, for example.\n\n[1] https://bugs.chromium.org/p/chromium/issues/detail?id\u003d1113596",
+      "parentUuid": "45ce235d_57115830",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "19a5797b_5a63d53a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-20T10:31:19Z",
+      "side": 1,
+      "message": "Tomorrow is not a lot of time.  Let\u0027s see what we can do ...",
+      "parentUuid": "baf0e040_6938592e",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
