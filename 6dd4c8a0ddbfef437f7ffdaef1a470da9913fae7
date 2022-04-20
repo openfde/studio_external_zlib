@@ -227,6 +227,52 @@
       "parentUuid": "baf0e040_6938592e",
       "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0339284_640513f0",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 229,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-20T10:42:47Z",
+      "side": 1,
+      "message": "Problem is the {host,device} chromium zlib are using different hash functions. Fix: make chromium use the same hash in the host,client parts of the updating system.",
+      "range": {
+        "startLine": 228,
+        "startChar": 53,
+        "endLine": 229,
+        "endChar": 74
+      },
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "5a03c4c5_68018a20",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-20T10:42:47Z",
+      "side": 1,
+      "message": "Let\u0027s change \u003d\u003e \"-DUSE_ZLIB_RABIN_KARP_ROLLING_HASH\" please.",
+      "range": {
+        "startLine": 230,
+        "startChar": 10,
+        "endLine": 230,
+        "endChar": 38
+      },
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
