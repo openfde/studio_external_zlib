@@ -267,6 +267,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1ca95a37_c61219a2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-20T23:50:59Z",
+      "side": 1,
+      "message": "\u003e Tomorrow is not a lot of time.  Let\u0027s see what we can do ...\n\nyeah, i didn\u0027t realize you wanted to go in a direction that involved _new_ code :-(\n\nit\u0027s probably a bit late for us to take that chromium zlib change for T _anyway_ --- we can probably trivially take this change (and catch up zlib in AOSP master for *U*) but luoqiangwei1@ might have to cherrypick that zlib change if he needs it in T. (aiui from zhangkelvin we don\u0027t because we\u0027ve already stopped using that OTA mechanism, and no-one else seems to have hit this?)",
+      "parentUuid": "2f23c102_40a384ff",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0339284_640513f0",
         "filename": "Android.bp",
         "patchSetId": 3
