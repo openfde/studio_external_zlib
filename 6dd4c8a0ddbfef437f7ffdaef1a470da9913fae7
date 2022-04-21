@@ -321,6 +321,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "19ae133c_c5df6eb7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-21T22:54:07Z",
+      "side": 1,
+      "message": "\u003e @Elliott: would the one-liner I suggested above be easier to backport to T (as a temporary workaround until we finish the refactor suggested by Noel)?\n\ni think at this point, that\u0027s a question for luoqiangwei1 --- i doubt we\u0027ll backport anything to T (since this path is no longer used by us, and will probably be removed in a future release anyway).\n\n(this is also why i\u0027ve not been very helpful in clarifying the exact failure circumstances --- i haven\u0027t personally worked on OTA in years, and i don\u0027t think zhangkelvin has had to work on this code recently. luoqiangwei1 might be able to clarify though.)\n\n[as usual, i\u0027ll rely on zhangkelvin to correct me if i\u0027m wrong about anything!]",
+      "parentUuid": "1c88411c_d7f56aa2",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0339284_640513f0",
         "filename": "Android.bp",
         "patchSetId": 3
