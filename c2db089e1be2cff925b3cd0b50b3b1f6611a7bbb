@@ -16,6 +16,23 @@
       "message": "AOSP compiled successfully.\n\nUse command: make target-files-package",
       "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "2b0c0b8f_30088b24",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-04-21T15:04:37Z",
+      "side": 1,
+      "message": "By the way, we have data showing that the compressed result of ARM \u003d\u003d x86:\nhttps://bugs.chromium.org/p/chromium/issues/detail?id\u003d1316541#c19",
+      "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
