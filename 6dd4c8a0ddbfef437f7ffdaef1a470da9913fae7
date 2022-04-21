@@ -285,6 +285,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "4bf920b5_29c1eab8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-04-21T06:14:37Z",
+      "side": 1,
+      "message": "@Elliott: would the one-liner I suggested above be easier to backport to T (as a temporary workaround until we finish the refactor suggested by Noel)?",
+      "parentUuid": "1ca95a37_c61219a2",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0339284_640513f0",
         "filename": "Android.bp",
         "patchSetId": 3
