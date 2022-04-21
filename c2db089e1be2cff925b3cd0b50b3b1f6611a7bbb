@@ -52,6 +52,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8c1ecc41_213dbe6d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-04-21T21:12:33Z",
+      "side": 1,
+      "message": "I would also suggest to update the CL msg, quote \"imgdiff (IA-64) and updater (arm64) compress the same file (both use libz), which will produce different result\".\n\nThe data we collect so far seems to indicate that is not the behavior of Chromium\u0027s zlib.\n",
+      "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "587dc0c1_e6d1f9b5",
