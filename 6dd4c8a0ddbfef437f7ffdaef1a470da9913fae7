@@ -303,6 +303,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "1c88411c_d7f56aa2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-21T16:05:16Z",
+      "side": 1,
+      "message": "Elliot \u003e yeah, i didn\u0027t realize you wanted to go in a direction that involved _new_ code :-(\n\nAt the time was working on the assumption that there was a \"libz\" on one end: aka a canonical zlib.  This code is what we\u0027d need to do match them bit stream wise.  \n\nLater came the detail that chromium zlib is on server and client. \"hermetic and all\".  No one confirmed that reading back, but if so, then the one-liner Ade mentioned should work.",
+      "parentUuid": "4bf920b5_29c1eab8",
+      "revId": "6dd4c8a0ddbfef437f7ffdaef1a470da9913fae7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "e0339284_640513f0",
         "filename": "Android.bp",
         "patchSetId": 3
