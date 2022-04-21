@@ -50,6 +50,52 @@
       "message": "Added to the CQ the one-liner workaround (https://chromium-review.googlesource.com/c/chromium/src/+/3587609), patchset 3 should be good to go.\n\nWe will be updating our findings on https://bugs.chromium.org/p/chromium/issues/detail?id\u003d1316541",
       "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "587dc0c1_e6d1f9b5",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 230,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-21T16:17:27Z",
+      "side": 1,
+      "message": "These details are being questioned on crbug.com/1316541.  Note sure they are true. Suggest we remove these lines until we know more.",
+      "range": {
+        "startLine": 229,
+        "startChar": 11,
+        "endLine": 230,
+        "endChar": 96
+      },
+      "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6ea82a94_ff067fc7",
+        "filename": "Android.bp",
+        "patchSetId": 5
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-21T16:17:27Z",
+      "side": 1,
+      "message": "Apols: the https://chromium-review.googlesource.com/c/chromium/src/+/3587609 \"one-liner\" is using CHROMIUM_ZLIB_NO_CASTAGNOLI so use\n\n   \"-DCHROMIUM_ZLIB_NO_CASTAGNOLI\"\n\nhere as you had it.",
+      "range": {
+        "startLine": 231,
+        "startChar": 8,
+        "endLine": 231,
+        "endChar": 45
+      },
+      "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
