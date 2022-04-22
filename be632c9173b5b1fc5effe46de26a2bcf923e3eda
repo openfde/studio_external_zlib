@@ -34,6 +34,24 @@
       "parentUuid": "16af823f_248f970d",
       "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3e1105e6_595ce6eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2022-04-22T16:23:42Z",
+      "side": 1,
+      "message": "And Virtual A/B will probably replace non-AB in the next few releases. I can\u0027t give any specific date/year, but non-AB is definitely going away.",
+      "parentUuid": "be0a480f_a1dadbea",
+      "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
