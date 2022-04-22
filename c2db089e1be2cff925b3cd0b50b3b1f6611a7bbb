@@ -71,6 +71,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "d4969290_92296a76",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 5
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-22T10:25:37Z",
+      "side": 1,
+      "message": "Yes, in many cases, it is the same result (for example, many deflate chunks of incremental upgrade have been upgraded successfully), but there are some special cases.\n\nThis file: https://drive.google.com/file/d/1ugTnsLmPH3Rm7SJf-DOwNAVgBfehJPvV/view?usp\u003dsharing\n\nMaybe later, I can provide two different compression programs on arm and IA-64 platforms to observe this phenomenon\n\n\"The current OTA package built with imgdiff(Running on x86) uses the insert_string_c method, while the updater uses the insert_string_simd(Running on Arm64) method。\"",
+      "parentUuid": "2b0c0b8f_30088b24",
+      "revId": "c2db089e1be2cff925b3cd0b50b3b1f6611a7bbb",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "587dc0c1_e6d1f9b5",
         "filename": "Android.bp",
         "patchSetId": 5
