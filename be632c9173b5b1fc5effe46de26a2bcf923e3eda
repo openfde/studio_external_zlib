@@ -69,6 +69,24 @@
       "message": "I\u0027m not an Android developer, but the patch looks good from a Chromium\u0027s zlib perspective.",
       "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f09dbb01_a90a5719",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1880274
+      },
+      "writtenOn": "2022-04-24T08:47:03Z",
+      "side": 1,
+      "message": "I have a second question. If we finally need to use virtual A/B update, is there a specific time to disable the traditional OTA upgrade? (Inform other manufacturers that they should not use traditional OTA upgrade on the new Android version, for example, Android T)\n\nBecause we promise to provide at least three major version upgrades, we should prohibit the use of traditional OTA upgrades at an early stage, and provide maintenance of traditional OTA upgrades in subsequent versions(The next two major versions).",
+      "parentUuid": "3e1105e6_595ce6eb",
+      "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
