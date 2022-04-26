@@ -123,6 +123,24 @@
       "parentUuid": "0eb82e6b_6eb51ab1",
       "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2764a72a_f5bc2d8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-04-26T00:25:16Z",
+      "side": 1,
+      "message": "It landed 4 days ago (i.e. https://chromium-review.googlesource.com/c/chromium/src/+/3587609).",
+      "parentUuid": "42d0f3a5_881aef3b",
+      "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
