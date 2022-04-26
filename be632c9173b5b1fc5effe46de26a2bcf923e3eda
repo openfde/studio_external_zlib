@@ -141,6 +141,24 @@
       "parentUuid": "42d0f3a5_881aef3b",
       "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "77c446e8_1048c551",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1270007
+      },
+      "writtenOn": "2022-04-26T01:56:05Z",
+      "side": 1,
+      "message": "Hans Wennborg in chromium had a follow-up question:\n\n\"Will AOSP provide test/fuzz coverage for this build config?\"",
+      "parentUuid": "2764a72a_f5bc2d8b",
+      "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
