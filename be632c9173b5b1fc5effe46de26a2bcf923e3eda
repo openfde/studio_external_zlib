@@ -87,6 +87,42 @@
       "parentUuid": "3e1105e6_595ce6eb",
       "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c391cc7_df5ae995",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-26T00:22:53Z",
+      "side": 1,
+      "message": "(fwiw, i\u0027m trying to get this topic added to the next google-xiaomi sync so that the relevant OTA folks are involved. i\u0027m not sure whether this was covered at bootcamp yet, but zhangkelvin should know...)",
+      "parentUuid": "f09dbb01_a90a5719",
+      "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "42d0f3a5_881aef3b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 6
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-04-26T00:22:53Z",
+      "side": 1,
+      "message": "do we have the necessary `(;)` removal fix upstream? let me know when we do, and i\u0027ll sync to get that and then this should pass presubmit...",
+      "parentUuid": "0eb82e6b_6eb51ab1",
+      "revId": "be632c9173b5b1fc5effe46de26a2bcf923e3eda",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
