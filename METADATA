@@ -5,11 +5,11 @@ third_party {
     type: GIT
     value: "https://chromium.googlesource.com/chromium/src/third_party/zlib/"
   }
-  version: "0078980ac63e9b1642017b3ec556e341ff70e002"
+  version: "64bbf988543996eb8df9a86877b32917187eba8f"
   license_type: NOTICE
   last_upgrade_date {
     year: 2022
-    month: 4
-    day: 28
+    month: 6
+    day: 10
   }
 }
