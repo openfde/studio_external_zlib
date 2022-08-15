@@ -34,6 +34,23 @@
       "parentUuid": "2cc5c8e0_691d7969",
       "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a25f60d6_d9df2a1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-08-15T15:28:41Z",
+      "side": 1,
+      "message": "+cavalcantii fyi, since i assume chromium will try to build with newer clangs sooner or later...",
+      "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
