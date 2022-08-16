@@ -69,6 +69,24 @@
       "parentUuid": "356ee553_3919f2e3",
       "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f2a818c7_b3151435",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1851014
+      },
+      "writtenOn": "2022-08-16T00:27:07Z",
+      "side": 1,
+      "message": "Thanks for the add, I really appreciate it.\n\nMay I confirm which version of clang would prompt compiler warnings that required the newly added flags?\n\nOdds are we may have to add something similar to Chromium\u0027s zlib BUILD.GN (as V8 and others rely on that to build).",
+      "parentUuid": "a25f60d6_d9df2a1f",
+      "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
