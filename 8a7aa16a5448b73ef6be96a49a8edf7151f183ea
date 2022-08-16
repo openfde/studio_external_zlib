@@ -105,6 +105,24 @@
       "parentUuid": "f2a818c7_b3151435",
       "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "fc4a96ac_9ca2f592",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1052399
+      },
+      "writtenOn": "2022-08-16T21:47:04Z",
+      "side": 1,
+      "message": "b/239661264 was filed for this warning, looked like for the current r458507.\nyikong@ and srhines@ may have more info. r468909 is work-in-progress.\nThis warning was and is still disabled globally.\nSo this CL is useful only for the future when it is not disabled globally.\nFor the SHAs:\nSVN version, commit date, SHA\nr458507,2022-04-08,a58d0af058038595c93de961b725f86997cf8d4a\nr468909,2022-07-25,7bb1151ba21e26d91ddaa83177bb58b4d1c36710",
+      "parentUuid": "e0c6d8cc_8b845d61",
+      "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
