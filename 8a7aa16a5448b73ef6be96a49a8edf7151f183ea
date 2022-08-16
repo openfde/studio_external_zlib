@@ -87,6 +87,24 @@
       "parentUuid": "a25f60d6_d9df2a1f",
       "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e0c6d8cc_8b845d61",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-08-16T21:19:37Z",
+      "side": 1,
+      "message": "looks like the bug was http://b/241601211 \"r468909, deprecated-builtins and other new deprecated-* warnings\", so i think r468909 will be the llvm revision number.\n\ni\u0027m not sure how to turn that back into an llvm SHA though, but someone else will know...",
+      "parentUuid": "f2a818c7_b3151435",
+      "revId": "8a7aa16a5448b73ef6be96a49a8edf7151f183ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
