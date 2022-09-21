@@ -34,6 +34,41 @@
       "parentUuid": "b3810fe9_5f3bb558",
       "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7280bedf_83cf66d3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-09-21T14:48:35Z",
+      "side": 1,
+      "message": "\u003e Presubmit says new test case added by \"Sync with zlib 1.2.12.1, patch 1 of N\" is breaking the build ;(\n\nyeah, that\u0027s fine --- just add the appropriate `-Wno-` to the .bp file so the tests aren\u0027t built with that. (we have to do this kind of thing all the time in external/.)",
+      "parentUuid": "10ded65b_55d0c04e",
+      "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "66ba1021_53ac8042",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-09-21T14:48:35Z",
+      "side": 1,
+      "message": "+cavalcantii though, in case he wants to fix this upstream. (i\u0027m guessing not, though, if they don\u0027t have -Wunused on already.)",
+      "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
