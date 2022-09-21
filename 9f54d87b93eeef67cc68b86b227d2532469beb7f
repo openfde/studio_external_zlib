@@ -121,6 +121,23 @@
       "parentUuid": "105579f7_73a8b0e1",
       "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c0e035ac_08a52ab9",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-09-21T19:54:37Z",
+      "side": 1,
+      "message": "On a second look, it may be the case we can drop the new utest implementation (https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/tests/infcover.cc;l\u003d739) instead reusing the previous inf() function (https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/tests/infcover.cc;l\u003d306) with the proper payload that exposes the overflow (https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/tests/infcover.cc;l\u003d741).",
+      "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
