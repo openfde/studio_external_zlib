@@ -86,6 +86,23 @@
       "message": "(+scroggo who was asking whether there was an in-progress update on an unrelated bug...)",
       "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "105579f7_73a8b0e1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-09-21T19:50:21Z",
+      "side": 1,
+      "message": "You may want to upgrade to the ToT Chromium\u0027s zlib anyway as it has:\na) A fix to a CVE (https://bugs.chromium.org/p/chromium/issues/detail?id\u003d1355103#c50).\nb) Improvement of +7% faster decompression by using flatter Huffman tables.\nc) Added new PMULL CRC-32 (between +4% to +10% faster decompression).\n\nConcerning the new test, that was added to cover the CVE.",
+      "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
