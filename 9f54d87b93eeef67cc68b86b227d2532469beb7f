@@ -138,6 +138,24 @@
       "message": "On a second look, it may be the case we can drop the new utest implementation (https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/tests/infcover.cc;l\u003d739) instead reusing the previous inf() function (https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/tests/infcover.cc;l\u003d306) with the proper payload that exposes the overflow (https://source.chromium.org/chromium/chromium/src/+/main:third_party/zlib/contrib/tests/infcover.cc;l\u003d741).",
       "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f65b37b5_ad5dfcd6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2022-09-21T19:56:55Z",
+      "side": 1,
+      "message": "Answering the question, that is for CVE-2022-37434.\n\nMy suggestion for now is to do what you suggested (i.e. workaround the -Wunused) and later in this week I will try to cleanup that in Chromium\u0027s zlib.\n:-)",
+      "parentUuid": "c0e035ac_08a52ab9",
+      "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
