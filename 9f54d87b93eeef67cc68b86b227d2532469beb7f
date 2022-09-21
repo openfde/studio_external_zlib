@@ -103,6 +103,24 @@
       "message": "You may want to upgrade to the ToT Chromium\u0027s zlib anyway as it has:\na) A fix to a CVE (https://bugs.chromium.org/p/chromium/issues/detail?id\u003d1355103#c50).\nb) Improvement of +7% faster decompression by using flatter Huffman tables.\nc) Added new PMULL CRC-32 (between +4% to +10% faster decompression).\n\nConcerning the new test, that was added to cover the CVE.",
       "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f92e7ff6_8d9ee9e8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-09-21T19:54:00Z",
+      "side": 1,
+      "message": "\u003e a) A fix to a CVE (https://bugs.chromium.org/p/chromium/issues/detail?id\u003d1355103#c50).\n\npermission denied :-(\n\nis that CVE-2022-37434 or a new CVE?\n\n\u003e Concerning the new test, that was added to cover the CVE.\n\nyeah, my point was just that it doesn\u0027t build with -Wunused. we\u0027ll work around that in our build file, but i wondered whether that was intended or a mistake.",
+      "parentUuid": "105579f7_73a8b0e1",
+      "revId": "9f54d87b93eeef67cc68b86b227d2532469beb7f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
