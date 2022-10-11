@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8b206bd_deb0e793",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1130827
+      },
+      "writtenOn": "2022-10-11T06:00:46Z",
+      "side": 1,
+      "message": "Hi Yi-yo,\n\nWould you add\nhttps://android-review.googlesource.com/c/platform/external/zlib/+/2221642\nto the topic?",
+      "revId": "08979cbc61ef6de7b32c6cf273883d0f2deab95c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
