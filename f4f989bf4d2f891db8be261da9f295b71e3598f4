@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c9429e7_78fef142",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-11-16T01:05:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5990de37_8ce57909",
+      "revId": "f4f989bf4d2f891db8be261da9f295b71e3598f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "f10ce0c7_3d9f2fe1",
@@ -66,6 +84,30 @@
       "writtenOn": "2020-10-13T20:44:53Z",
       "side": 1,
       "message": "We don\u0027t currently have a way to pass fuzzer-specific options through to our infrastructure. It\u0027s in our backlog, so you could leave TODO(b/170761284) here.",
+      "range": {
+        "startLine": 223,
+        "startChar": 4,
+        "endLine": 223,
+        "endChar": 53
+      },
+      "revId": "f4f989bf4d2f891db8be261da9f295b71e3598f4",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "47c6f4da_8663d8f6",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 223,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-11-16T01:05:45Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f10ce0c7_3d9f2fe1",
       "range": {
         "startLine": 223,
         "startChar": 4,
