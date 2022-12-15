@@ -178,6 +178,7 @@ cc_library {
         },
     },
 
+    sdk_version: "minimum",
     stubs: {
         versions: [
             "29",
@@ -254,22 +255,33 @@ cc_binary {
     },
 }
 
+cc_library {
+    name: "zlib_google_compression_utils_portable",
+    defaults: ["libz_defaults"],
+    srcs: [
+        "google/compression_utils_portable.cc",
+    ],
+    export_include_dirs: ["google"],
+    host_supported: true,
+    sdk_version: "minimum",
+    visibility: ["//external/angle"],
+}
+
 cc_test {
     name: "zlib_tests",
     srcs: [
         "contrib/tests/infcover.cc",
         "contrib/tests/utils_unittest.cc",
-        "google/compression_utils_portable.cc",
     ],
     cflags: [
         "-Wno-unused-parameter",
     ],
     include_dirs: [
-        "external/zlib/google",
         // These tests include "gtest.h" rather than the usual "gtest/gtest.h".
         "external/googletest/googletest/include/gtest/",
     ],
     shared_libs: ["libz"],
+    static_libs: ["zlib_google_compression_utils_portable"],
     host_supported: true,
     test_suites: ["device-tests"],
 }
