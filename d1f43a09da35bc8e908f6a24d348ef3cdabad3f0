@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "53ba4a13_e777890d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-15T23:58:42Z",
+      "side": 1,
+      "message": "although the \"last known good build\" passes, this does seem like it might be a legit failure caused by this change?\n```\nbuild/make/packaging/distdir.mk:38: error: overriding commands for target `/buildbot/dist_dirs/aosp-master-linux-aosp_cf_x86_64_phone-userdebug_coverage/P46181256/cc_apis/libz.xml\u0027, previously defined at build/make/packaging/distdir.mk:38\n```\n(though obviously that\u0027s not a very helpful error message :-) )",
+      "revId": "d1f43a09da35bc8e908f6a24d348ef3cdabad3f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
