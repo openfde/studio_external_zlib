@@ -87,6 +87,24 @@
       "parentUuid": "09b7696f_95decd1f",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a2fb16f6_ebb28016",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2022-12-16T20:03:10Z",
+      "side": 1,
+      "message": "That was probably the highest supported by Chromium\u0027s Android toolchain when the script was created.  I use 29 locally.  What value makes sense there in AOSP?",
+      "parentUuid": "177302ac_3029fa65",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
