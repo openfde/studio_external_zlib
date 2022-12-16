@@ -105,6 +105,42 @@
       "parentUuid": "177302ac_3029fa65",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "549c37e9_24cf60a8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-16T20:03:43Z",
+      "side": 1,
+      "message": "thanks, i\u0027ve asked on that cl... hopefully someone there will know!",
+      "parentUuid": "177302ac_3029fa65",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "13db7b7a_acef8d80",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-16T20:03:43Z",
+      "side": 1,
+      "message": "but if you look at that section of the .bp file in the other change in this topic (https://android-review.git.corp.google.com/c/platform/external/angle/+/2360448), i\u0027m not, right?",
+      "parentUuid": "8874861d_8f918641",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
