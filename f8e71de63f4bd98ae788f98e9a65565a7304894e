@@ -51,6 +51,24 @@
       "message": "gah...\n```\nerror: external/angle/Android.bp:5782:1: dependency \"libz\" of \"libGLESv2_angle\" missing variant:\n  os:android,image:,arch:arm64_armv8-a,sdk:sdk,link:static\n```\nwhy is this working for me locally, for x86-64?",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "177302ac_3029fa65",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1941110
+      },
+      "writtenOn": "2022-12-16T19:57:44Z",
+      "side": 1,
+      "message": "28 is hardcoded in our codegen https://crsrc.org/c/third_party/angle/scripts/generate_android_bp.py;drc\u003dbdb127da76fdf23d4876c1d0a1499d2147432344;l\u003d27\n\nand comes from the original implementation here: https://crrev.com/c/2079195\n\nI am not sure what kind of constraint it is",
+      "parentUuid": "d612f4b9_bcad1310",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
