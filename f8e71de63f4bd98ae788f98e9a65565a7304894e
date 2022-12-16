@@ -159,6 +159,42 @@
       "parentUuid": "549c37e9_24cf60a8",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4f1f7dc_9d9a8924",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-12-16T20:12:33Z",
+      "side": 1,
+      "message": "It depends on what you\u0027re doing with these modules.  You have to have `sdk_version` set if you want to be able to distribute these modules outside of the platform, either in a play store APK or a mainline module.  If you\u0027re only distributing these with the platform then you can leave out `sdk_version`.",
+      "parentUuid": "9fe54b41_709c34df",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "27531326_1b6b52e2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-12-16T20:12:33Z",
+      "side": 1,
+      "message": "The failures used PS1 of that CL.  ab/P46263654 shows sha 1b8f0da",
+      "parentUuid": "13db7b7a_acef8d80",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
