@@ -34,6 +34,23 @@
       "parentUuid": "ad755e81_9c297a4e",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "09b7696f_95decd1f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-16T17:50:10Z",
+      "side": 1,
+      "message": "gah...\n```\nerror: external/angle/Android.bp:5782:1: dependency \"libz\" of \"libGLESv2_angle\" missing variant:\n  os:android,image:,arch:arm64_armv8-a,sdk:sdk,link:static\n```\nwhy is this working for me locally, for x86-64?",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
