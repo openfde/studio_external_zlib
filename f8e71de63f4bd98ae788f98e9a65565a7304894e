@@ -249,6 +249,24 @@
       "parentUuid": "38f4146d_a4fd2bf5",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c650962_aeb2e042",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2022-12-16T20:17:53Z",
+      "side": 1,
+      "message": "Yes, that was actually the impetus to landing ANGLE in AOSP to begin with, to enable partners.",
+      "parentUuid": "549cd089_d87162df",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
