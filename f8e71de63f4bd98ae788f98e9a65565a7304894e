@@ -231,6 +231,24 @@
       "parentUuid": "27531326_1b6b52e2",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "549cd089_d87162df",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-16T20:15:50Z",
+      "side": 1,
+      "message": "building from AOSP rather than from chromium?",
+      "parentUuid": "38f4146d_a4fd2bf5",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
