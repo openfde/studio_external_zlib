@@ -16,6 +16,24 @@
       "message": "(one side effect is that angle now depends on libz_static rather than libz. i did wonder whether an even better solution to all this is to actually just have a libz_angle that\u0027s libz_static + the new google_compression_utils library all in one? there\u0027s no obvious reason for them to be separate, and that might make the build rules simpler? [not having tried it, though, i don\u0027t know if that\u0027s _actually_ true, or it just ends up \"differently complicated\"!])",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d612f4b9_bcad1310",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-16T17:49:05Z",
+      "side": 1,
+      "message": "actually, another \"are we just making our lives hard for no reason here?\" question (this for romanl rather than ccross) ... does angle in AOSP _really_ care about sdk_version 28, or is that just something you care about for the copy in *chromium* that\u0027s been faithfully (but uselessly) copied across into our build system? (i ask because \"28\" is a weird number. \"i\u0027m in a mainline module\" is usually \"29\", so i\u0027m not sure where \"28\" comes from? and i _think_ we can avoid all of this unpleasantness in zlib if we didn\u0027t have the \"28\" constraint in angle?)",
+      "parentUuid": "ad755e81_9c297a4e",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
