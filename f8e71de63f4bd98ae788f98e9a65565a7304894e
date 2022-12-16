@@ -69,6 +69,24 @@
       "parentUuid": "d612f4b9_bcad1310",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8874861d_8f918641",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-12-16T20:00:25Z",
+      "side": 1,
+      "message": "Looks like you\u0027re missing the patch to angle to use libz_static instead of libz.",
+      "parentUuid": "09b7696f_95decd1f",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
