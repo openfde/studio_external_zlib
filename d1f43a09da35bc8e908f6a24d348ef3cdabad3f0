@@ -16,6 +16,24 @@
       "message": "although the \"last known good build\" passes, this does seem like it might be a legit failure caused by this change?\n```\nbuild/make/packaging/distdir.mk:38: error: overriding commands for target `/buildbot/dist_dirs/aosp-master-linux-aosp_cf_x86_64_phone-userdebug_coverage/P46181256/cc_apis/libz.xml\u0027, previously defined at build/make/packaging/distdir.mk:38\n```\n(though obviously that\u0027s not a very helpful error message :-) )",
       "revId": "d1f43a09da35bc8e908f6a24d348ef3cdabad3f0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "291b7f98_0caf9794",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2022-12-16T00:05:41Z",
+      "side": 1,
+      "message": "That\u0027s coming from https://cs.android.com/android/platform/superproject/+/master:build/make/core/main.mk;l\u003d1910;drc\u003dd6c6e3a9f371f627ba048cc47c29a496314e16f1, which probably can\u0027t handle two variants.\n\nlibz is in the NDK, and this is making a shared SDK variant, which is probably conflicting.  There isn\u0027t a way to create only a static SDK variant, you may need to create a `libz_static` module with `sdk_version` set.  `libz` could then be a tiny wrapper with `whole_static_libs: [\"libz_static\"]`.",
+      "parentUuid": "53ba4a13_e777890d",
+      "revId": "d1f43a09da35bc8e908f6a24d348ef3cdabad3f0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
