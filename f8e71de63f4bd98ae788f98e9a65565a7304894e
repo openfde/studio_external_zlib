@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ad755e81_9c297a4e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2022-12-16T17:43:00Z",
+      "side": 1,
+      "message": "(one side effect is that angle now depends on libz_static rather than libz. i did wonder whether an even better solution to all this is to actually just have a libz_angle that\u0027s libz_static + the new google_compression_utils library all in one? there\u0027s no obvious reason for them to be separate, and that might make the build rules simpler? [not having tried it, though, i don\u0027t know if that\u0027s _actually_ true, or it just ends up \"differently complicated\"!])",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
