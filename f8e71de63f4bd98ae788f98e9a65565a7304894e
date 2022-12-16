@@ -195,6 +195,24 @@
       "parentUuid": "13db7b7a_acef8d80",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "38f4146d_a4fd2bf5",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1097542
+      },
+      "writtenOn": "2022-12-16T20:14:48Z",
+      "side": 1,
+      "message": "\u003e play store APK or a mainline module\n\nWe\u0027d like to keep this option available to us, and we may have downstream partners that are already doing that.",
+      "parentUuid": "d4f1f7dc_9d9a8924",
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
