@@ -285,6 +285,29 @@
       "parentUuid": "6c650962_aeb2e042",
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "48933b69_f31269e4",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-02-07T08:30:15Z",
+      "side": 1,
+      "message": "This is the change that causes the build failure for the coverage target.\n\nWithout this, libz.so links against android_x86_silvermont_shared_current/libc.so which doesn\u0027t export __umoddi3 from LIBC_PRIVATE namespace.  With this, libz.so links against android_x86_silvermont_shared_cov/libc.so which exports this symbol from the private namespace.\n\nThe difference in exported symbols is also partly because the \"current\" variant uses stub.map version script while the \"cov\" variant uses libc.x86.map.  The latter map file exports __umoddi3.\n\nI am not yet sure of the reason for either of the differences.",
+      "range": {
+        "startLine": 166,
+        "startChar": 3,
+        "endLine": 169,
+        "endChar": 6
+      },
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
