@@ -308,6 +308,30 @@
       },
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d6038cce_0511c056",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-02-08T22:57:04Z",
+      "side": 1,
+      "message": "what/where is this \"stub.map\" thing? (and can i delete it? :-) )\n\nthat seems weird ... shouldn\u0027t everything be using libc.x86.map?",
+      "parentUuid": "48933b69_f31269e4",
+      "range": {
+        "startLine": 166,
+        "startChar": 3,
+        "endLine": 169,
+        "endChar": 6
+      },
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
