@@ -332,6 +332,54 @@
       },
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98c40578_64c54b5c",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-02-10T07:06:31Z",
+      "side": 1,
+      "message": "It\u0027s a generated stub found at out/soong/.intermediates/bionic/libc/libc/android_x86_silvermont_shared_current/gen/stub.map.  It\u0027s probably from https://android.googlesource.com/platform/build/soong/+/master/cc/ndk_library.go#265, which also connects to a comment from ccross@ in internal chat thread that the coverage build might be linking against a libc stub library.",
+      "parentUuid": "d6038cce_0511c056",
+      "range": {
+        "startLine": 166,
+        "startChar": 3,
+        "endLine": 169,
+        "endChar": 6
+      },
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "bb258928_2c208f04",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2023-02-10T07:06:31Z",
+      "side": 1,
+      "message": "out/soong/.intermediates/bionic/libc/libc/android_x86_silvermont_shared_current/gen/stub.map",
+      "parentUuid": "d6038cce_0511c056",
+      "range": {
+        "startLine": 166,
+        "startChar": 3,
+        "endLine": 169,
+        "endChar": 6
+      },
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
