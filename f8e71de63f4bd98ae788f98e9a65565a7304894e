@@ -380,6 +380,30 @@
       },
       "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "654ea54e_11f2b4cb",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 169,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-02-14T21:08:31Z",
+      "side": 1,
+      "message": "is there any documentation for that? seems like there\u0027s just the one file in the build system that talks about it, and the function that handles this seems like it already has a case for \"this is in the NDK, i shouldn\u0027t be doing this\" that\u0027s not firing?",
+      "parentUuid": "bb258928_2c208f04",
+      "range": {
+        "startLine": 166,
+        "startChar": 3,
+        "endLine": 169,
+        "endChar": 6
+      },
+      "revId": "f8e71de63f4bd98ae788f98e9a65565a7304894e",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
