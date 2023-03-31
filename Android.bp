@@ -128,6 +128,12 @@ cc_defaults {
         },
     },
     target: {
+        android: {
+            cflags: [
+                // _FILE_OFFSET_BITS unset is baked into the NDK ABI
+                "-U_FILE_OFFSET_BITS",
+            ],
+        },
         android_arm: {
             cflags: [
                 // Since we're building for the platform, we claim to be Linux rather than
