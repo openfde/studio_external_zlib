@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6aaa3769_00332bd7",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-04-04T22:32:03Z",
+      "side": 1,
+      "message": "oh, yeah, +rprichard --- i forgot about this. i tried to update zlib while you were out, and hit this. i literally can\u0027t even see the actual error message in the kokoro log! but i\u0027m hopeful that someone who (a) can see the error and (b) presumably understands what it means because they\u0027ve been here before will be able to fix the ndk build to use the new upstream chromium CMakeLists.txt rather than your current Android-only one?",
+      "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
