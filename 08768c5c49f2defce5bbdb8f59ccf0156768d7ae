@@ -16,6 +16,24 @@
       "message": "oh, yeah, +rprichard --- i forgot about this. i tried to update zlib while you were out, and hit this. i literally can\u0027t even see the actual error message in the kokoro log! but i\u0027m hopeful that someone who (a) can see the error and (b) presumably understands what it means because they\u0027ve been here before will be able to fix the ndk build to use the new upstream chromium CMakeLists.txt rather than your current Android-only one?",
       "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c6938fa6_e23a7307",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2023-04-04T23:26:17Z",
+      "side": 1,
+      "message": "Are you able to access?\n\nhttps://fusion2.corp.google.com/invocations/1e69eb3d-e2fa-4691-9073-ab5041856342/targets/ndk%2Fpython3%2Fwindows_presubmit/log\n\nFrom there, it seems that external/python/cpython3/kokoro/build.cmd is failing early on:\n\n    C:\\tmpfs\\src\\git\\external\\python\\cpython3\u003emd \"C:\\tmpfs\\src\\git\\external\\python\\cpython3\\kokoro\\..\\..\\..\\..\\out\\python3\\artifact\" \n    The directory or file cannot be created.\n\n    C:\\tmpfs\\src\\git\\external\\python\\cpython3\u003eif 1 NEQ 0 goto :end \n\n    C:\\tmpfs\\src\\git\\external\\python\\cpython3\u003eexit /b 1 \n\n    C:\\tmpfs\\src\u003eif 1 NEQ 0 exit /b 1 \n\n\n\nThese builds are configured to place their output in an `out` directory in the root of the multi-git-repo checkout, partly because that\u0027s convenient for developers trying to recreate the kokoro builds locally (i.e. using the ndk-kokoro-main repo manifest, which kokoro itself doesn\u0027t use). If this directory has now become read-only, then we\u0027ll have to reconfigure things.\n\nThere was a recent change in google3 that switched the ndk-kokoro builds over to some new machine config, cl/520737351. Maybe that CL broke the builds. I don\u0027t know how to test that, but I\u0027ve triggered the `{ninja,python}/{darwin,linux,windows}_continuous` builds to see if they hit the same problem.",
+      "parentUuid": "6aaa3769_00332bd7",
+      "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
