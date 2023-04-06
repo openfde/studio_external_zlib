@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "67f04fa7_f9868f24",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 384,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-04-06T22:59:29Z",
+      "side": 1,
+      "message": "seems like there\u0027s still one broken #include upstream :-(",
+      "revId": "fe87f87a5fe9690ee5241f850f73c95bc70daad2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
