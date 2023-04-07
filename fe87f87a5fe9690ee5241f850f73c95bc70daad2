@@ -18,6 +18,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "42db7491_f455a148",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-04-07T15:54:21Z",
+      "side": 1,
+      "message": "awesome, thanks!\n\n(unfortunately the new upstream CMakeLists.txt seems to break some of our Windows builds, so we can\u0027t update right now. rprichard\u0027s looking into that [because it looks like we have _other_ problems with those builds too!], but hopefully we\u0027ll be able to sync with upstream again soon...)",
+      "parentUuid": "7930569d_f87d6e09",
+      "revId": "fe87f87a5fe9690ee5241f850f73c95bc70daad2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "67f04fa7_f9868f24",
