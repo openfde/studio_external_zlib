@@ -53,6 +53,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "b15b46cb_f235596a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-04-11T18:06:14Z",
+      "side": 1,
+      "message": "For reference, we landed the needed fix on Chromium zlib yesterday.\n:-)",
+      "parentUuid": "42db7491_f455a148",
+      "revId": "fe87f87a5fe9690ee5241f850f73c95bc70daad2",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "67f04fa7_f9868f24",
