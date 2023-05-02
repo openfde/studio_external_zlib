@@ -52,6 +52,24 @@
       "parentUuid": "c6938fa6_e23a7307",
       "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1b75a76_444bac89",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-05-02T22:41:21Z",
+      "side": 1,
+      "message": "kokoro rerun",
+      "parentUuid": "bc5418d6_8683fc5a",
+      "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
