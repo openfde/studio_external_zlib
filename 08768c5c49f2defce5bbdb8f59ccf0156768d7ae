@@ -88,6 +88,24 @@
       "parentUuid": "f1b75a76_444bac89",
       "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "24799057_e4805e9a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1229339
+      },
+      "writtenOn": "2023-05-02T23:20:47Z",
+      "side": 1,
+      "message": "I think we\u0027ll need to update `external/python/cpython3/kokoro/prepare_windows_externals.py`, patch_pythoncore_for_zlib. I\u0027ll check out the new zlib on my Windows machine and see what\u0027s necessary.",
+      "parentUuid": "c503bc75_e40ad7bd",
+      "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
