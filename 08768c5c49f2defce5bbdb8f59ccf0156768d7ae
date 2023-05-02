@@ -70,6 +70,24 @@
       "parentUuid": "bc5418d6_8683fc5a",
       "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c503bc75_e40ad7bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-05-02T23:00:09Z",
+      "side": 1,
+      "message": "okay, _now_ we have something that\u0027s related to zlib and python :-)\n```\nC:\\tmpfs\\src\\git\\external\\python\\cpython3\\Modules\\zlibmodule.c(10,10): fatal  error C1083: Cannot open include file: \u0027zlib.h\u0027: No such file or directory [C:\\tmpfs\\src\\git\\external\\python\\cpython3\\PCbuild\\pythoncore.vcxproj]\n```\nhopefully rprichard knows how to fix the vcxproj to work with the new cmakelists.txt?",
+      "parentUuid": "f1b75a76_444bac89",
+      "revId": "08768c5c49f2defce5bbdb8f59ccf0156768d7ae",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
