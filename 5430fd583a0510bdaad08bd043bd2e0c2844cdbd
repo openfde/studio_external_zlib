@@ -51,6 +51,23 @@
       "parentUuid": "28ab58a3_d85d6208",
       "revId": "5430fd583a0510bdaad08bd043bd2e0c2844cdbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a7dc696f_7f64ca4b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-07-13T00:11:16Z",
+      "side": 1,
+      "message": "To clarify, minigzip/minigzip.c* has nothing to do with minizip/minizip.c**, correct?\n\n* https://cs.android.com/android/platform/superproject/+/master:external/zlib/contrib/minigzip/\n** https://cs.android.com/android/platform/superproject/+/master:external/zlib/contrib/minizip/?q\u003dminizip",
+      "revId": "5430fd583a0510bdaad08bd043bd2e0c2844cdbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
