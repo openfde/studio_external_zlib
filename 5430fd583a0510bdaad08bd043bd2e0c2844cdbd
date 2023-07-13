@@ -86,6 +86,24 @@
       "parentUuid": "a7dc696f_7f64ca4b",
       "revId": "5430fd583a0510bdaad08bd043bd2e0c2844cdbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "65bb6e92_4356d11b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-07-13T19:30:35Z",
+      "side": 1,
+      "message": "Pretty cool, thanks for the explanation.",
+      "parentUuid": "c9dac86b_ebc53cc1",
+      "revId": "5430fd583a0510bdaad08bd043bd2e0c2844cdbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
