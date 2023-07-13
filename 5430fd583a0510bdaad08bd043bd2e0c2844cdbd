@@ -68,6 +68,24 @@
       "message": "To clarify, minigzip/minigzip.c* has nothing to do with minizip/minizip.c**, correct?\n\n* https://cs.android.com/android/platform/superproject/+/master:external/zlib/contrib/minigzip/\n** https://cs.android.com/android/platform/superproject/+/master:external/zlib/contrib/minizip/?q\u003dminizip",
       "revId": "5430fd583a0510bdaad08bd043bd2e0c2844cdbd",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9dac86b_ebc53cc1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-07-13T13:41:23Z",
+      "side": 1,
+      "message": "minigzip is (was) an implementation of gzip(1). for zip(1), we use https://cs.android.com/android/platform/superproject/+/main:system/libziparchive/ziptool.cpp (though it currently only implements unzip(1) and zipinfo(1), not actually zip(1).)",
+      "parentUuid": "a7dc696f_7f64ca4b",
+      "revId": "5430fd583a0510bdaad08bd043bd2e0c2844cdbd",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
