@@ -33,6 +33,24 @@
       "message": "@Elliott: the upgrade comes in the right time, given we landed an optimization in Chromium zlib that boosted the compression speeds between +31% (Arm) to +42% (Xeon 4th gen).\n\nThe aforementioned patch: https://chromium-review.googlesource.com/c/chromium/src/+/4906724\n\nAnd the full data: https://docs.google.com/spreadsheets/d/1kQfrE0niJggQqxxyBe935erWkR8Nrqc07leE5NL-S1U/edit?usp\u003dsharing",
       "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b178d019_a9f0a8d4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-27T19:21:32Z",
+      "side": 1,
+      "message": "but that\u0027s probably the patch i need to _disable_ to not break Java, right?",
+      "parentUuid": "28b6b64b_5e932900",
+      "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
