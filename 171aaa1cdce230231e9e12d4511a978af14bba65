@@ -51,6 +51,24 @@
       "parentUuid": "28b6b64b_5e932900",
       "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c62b1b71_0e042fb4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-10-27T19:59:56Z",
+      "side": 1,
+      "message": "The java issues were related to chunk_copy (guarded by INFLATE_CHUNK_SIMD_NEON).\n\nThe new optimization change was on insert_string (guarded by CRC32_ARMV8_CRC32).\n\nTherefore, it should be good to go.\n\nBut pay attention that the *result* of compressed content will be different from before.",
+      "parentUuid": "b178d019_a9f0a8d4",
+      "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
