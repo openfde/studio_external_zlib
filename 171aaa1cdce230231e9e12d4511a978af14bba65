@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9191c6ae_3bb249bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-27T15:04:23Z",
+      "side": 1,
+      "message": "another zlib update that breaks various libcore tests (testRead_golden and testRead_leavesBufUnmodified being the scariest):\n```\njunit.framework.AssertionFailedError: expected:\u003c22\u003e but was:\u003c24\u003e\n\tat junit.framework.Assert.fail(Assert.java:50)\n\tat junit.framework.Assert.failNotEquals(Assert.java:287)\n\tat junit.framework.Assert.assertEquals(Assert.java:67)\n\tat junit.framework.Assert.assertEquals(Assert.java:199)\n\tat junit.framework.Assert.assertEquals(Assert.java:205)\n\tat org.apache.harmony.tests.java.util.zip.DeflaterInputStreamTest.testAvailable(DeflaterInputStreamTest.java:68)\n```\n```\njunit.framework.AssertionFailedError: expected:\u003c23\u003e but was:\u003c25\u003e\n\tat junit.framework.Assert.fail(Assert.java:50)\n\tat junit.framework.Assert.failNotEquals(Assert.java:287)\n\tat junit.framework.Assert.assertEquals(Assert.java:67)\n\tat junit.framework.Assert.assertEquals(Assert.java:199)\n\tat junit.framework.Assert.assertEquals(Assert.java:205)\n\tat org.apache.harmony.tests.java.util.zip.DeflaterInputStreamTest.testReadByteArrayIntInt(DeflaterInputStreamTest.java:193)\n```\n```\njunit.framework.AssertionFailedError\n\tat junit.framework.Assert.fail(Assert.java:48)\n\tat junit.framework.Assert.assertTrue(Assert.java:20)\n\tat junit.framework.Assert.assertTrue(Assert.java:27)\n\tat org.apache.harmony.tests.java.util.zip.DeflaterInputStreamTest.testRead_golden(DeflaterInputStreamTest.java:152)\n```\n```\njunit.framework.AssertionFailedError\n\tat junit.framework.Assert.fail(Assert.java:48)\n\tat junit.framework.Assert.assertTrue(Assert.java:20)\n\tat junit.framework.Assert.assertTrue(Assert.java:27)\n\tat org.apache.harmony.tests.java.util.zip.DeflaterInputStreamTest.testRead_leavesBufUnmodified(DeflaterInputStreamTest.java:173)\n```\n```\njunit.framework.AssertionFailedError: expected:\u003c22\u003e but was:\u003c24\u003e\n\tat junit.framework.Assert.fail(Assert.java:50)\n\tat junit.framework.Assert.failNotEquals(Assert.java:287)\n\tat junit.framework.Assert.assertEquals(Assert.java:67)\n\tat junit.framework.Assert.assertEquals(Assert.java:199)\n\tat junit.framework.Assert.assertEquals(Assert.java:205)\n\tat org.apache.harmony.tests.java.util.zip.DeflaterInputStreamTest.testSkip(DeflaterInputStreamTest.java:319)\n```\n```\njunit.framework.AssertionFailedError: getTotalOut() for the default strategy did not correspond with JDK expected:\u003c86\u003e but was:\u003c88\u003e\n\tat junit.framework.Assert.fail(Assert.java:50)\n\tat junit.framework.Assert.failNotEquals(Assert.java:287)\n\tat junit.framework.Assert.assertEquals(Assert.java:67)\n\tat junit.framework.Assert.assertEquals(Assert.java:199)\n\tat org.apache.harmony.tests.java.util.zip.DeflaterTest.test_setStrategyI(DeflaterTest.java:735)\n```\nany idea which specific change might have caused this, and whether it came with an \"off\" switch?",
+      "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
