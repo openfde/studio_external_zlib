@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "98c9840a_e0032e75",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 222,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-10-27T20:02:58Z",
+      "side": 1,
+      "message": "My suggestion is to update the test expectations to accommodate the change in the hash function (i.e. ANZAC++ replaced CRC-32).\n\nUsing Rabin-Karp will be a perf regression of around 50% compared to what we are shipping in Chromium.",
+      "revId": "addc35b5b904322af958bedf237303b2bcf26fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
