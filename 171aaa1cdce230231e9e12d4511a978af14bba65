@@ -69,6 +69,24 @@
       "parentUuid": "b178d019_a9f0a8d4",
       "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "63bdad62_6f3151d6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-30T18:37:36Z",
+      "side": 1,
+      "message": "\u003e But pay attention that the result of compressed content will be different from before.\n\nis it expected that it\u0027s _larger_ (since that seems to be what the tests are saying)?",
+      "parentUuid": "c62b1b71_0e042fb4",
+      "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
