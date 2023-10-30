@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6503eb10_76f841d8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-10-30T19:17:51Z",
+      "side": 1,
+      "message": "Before a forget, aside the perf improvements, there is also a fix for a CVE (https://nvd.nist.gov/vuln/detail/CVE-2023-45853) but it only impacts the auxiliary minizip library that is built on top of zlib.",
+      "revId": "addc35b5b904322af958bedf237303b2bcf26fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "98c9840a_e0032e75",

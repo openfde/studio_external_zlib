@@ -87,6 +87,24 @@
       "parentUuid": "c62b1b71_0e042fb4",
       "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3f09c87a_77f9347a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-10-30T19:17:51Z",
+      "side": 1,
+      "message": "That is correct.\n\nWe traded faster compression speed (+31%@M1, +42%@Xeon SPR) for a small loss (avg 0.1% for snappy data corpus) in compression ratio when compared to previous hash (i.e. CRC-32).\n\nBut keep in mind that the new hash (ANZAC++) yields only in average 0.1% less compression ratio when compared to Rabin-Karp (i.e. used in canonical zlib).\n\nThe full data for the snappy data corpus (plus Linux kernel source and Javascript sources corpus) can be found here (look for \u0027average compression ratio\u0027):\nhttps://docs.google.com/spreadsheets/d/1kQfrE0niJggQqxxyBe935erWkR8Nrqc07leE5NL-S1U/edit?usp\u003dsharing",
+      "parentUuid": "63bdad62_6f3151d6",
+      "revId": "171aaa1cdce230231e9e12d4511a978af14bba65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
