@@ -18,6 +18,23 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "766960cd_c6447fe4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1512829
+      },
+      "writtenOn": "2023-10-30T19:18:38Z",
+      "side": 1,
+      "message": "Final recommendation is to always compare the speeds reported by zlib_bench (before and after) when toggling Chromium zlib build flags.",
+      "revId": "addc35b5b904322af958bedf237303b2bcf26fce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "98c9840a_e0032e75",
