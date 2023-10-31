@@ -16,6 +16,23 @@
       "message": "LGTM from the zlib perspective.",
       "revId": "31ac70c01b5488c5b9e21daead3bb64af782c845",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75e85a84_541fc143",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-10-31T23:50:38Z",
+      "side": 1,
+      "message": "hmm... looks like this breaks bootable/recovery/tests/unit/applypatch_modes_test.cpp too.\n\nzhangkelvin: is applypatch still supported in V?",
+      "revId": "31ac70c01b5488c5b9e21daead3bb64af782c845",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
