@@ -190,7 +190,10 @@ cc_library {
 cc_library {
     name: "libz_static",
     defaults: ["libz_defaults"],
-    visibility: ["//external/angle"],
+    visibility: [
+        "//external/angle",
+        "//hardware/google/gfxstream/guest/mesa/src/util",
+    ],
 
     srcs: libz_srcs,
 
@@ -376,7 +379,7 @@ cc_fuzz {
     srcs: ["contrib/tests/fuzzers/streaming_inflate_fuzzer.cc"],
     fuzz_config: {
         libfuzzer_options: ["max_len=256000"],
-    }
+    },
 }
 
 cc_fuzz {
