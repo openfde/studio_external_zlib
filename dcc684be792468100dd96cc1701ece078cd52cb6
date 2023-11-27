@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "559321b6_a4ed95bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-11-27T20:26:49Z",
+      "side": 1,
+      "message": "please fix the formatting. bpfmt can help with this.\n\n(also, given zlib\u0027s semi-special status, depending on what ccross/dwillemsen advise as the proper alternative to your bionic change, you might not need this at all.)",
+      "revId": "dcc684be792468100dd96cc1701ece078cd52cb6",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
