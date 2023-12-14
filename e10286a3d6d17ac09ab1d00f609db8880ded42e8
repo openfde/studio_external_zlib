@@ -33,6 +33,23 @@
       "message": "what do you need zlib for, specifically? we already can\u0027t upgrade zlib because of encoding changes. (note that our upstream is *chromium* zlib, not madler or zlib-ng or whatever zlib you were expecting.)",
       "revId": "e10286a3d6d17ac09ab1d00f609db8880ded42e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "0f30f4af_ca83066a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2023-12-14T19:08:30Z",
+      "side": 1,
+      "message": "ah, thanks --- yeah, if this is just for one function, \"no --- just disable that #define\".",
+      "revId": "e10286a3d6d17ac09ab1d00f609db8880ded42e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
