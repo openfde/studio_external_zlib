@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5065a01a_f1c6e919",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101621
+      },
+      "writtenOn": "2023-12-14T19:03:01Z",
+      "side": 1,
+      "message": "Added for this use case:\n\nhttps://android-review.git.corp.google.com/c/platform/hardware/google/gfxstream/+/2860585/4/guest/mesa/src/util/crc32.c\n\n(uses Zlib)",
+      "revId": "e10286a3d6d17ac09ab1d00f609db8880ded42e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
