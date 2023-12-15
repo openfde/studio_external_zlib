@@ -50,6 +50,24 @@
       "message": "ah, thanks --- yeah, if this is just for one function, \"no --- just disable that #define\".",
       "revId": "e10286a3d6d17ac09ab1d00f609db8880ded42e8",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bf2a330f_cfdc7baa",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1101621
+      },
+      "writtenOn": "2023-12-15T00:07:29Z",
+      "side": 1,
+      "message": "Ack.  Will do -- wasn\u0027t aware of the issues the existent issues with zlib.",
+      "parentUuid": "0f30f4af_ca83066a",
+      "revId": "e10286a3d6d17ac09ab1d00f609db8880ded42e8",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
