@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "cb076af4_254f4a49",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-01-04T18:31:05Z",
+      "side": 1,
+      "message": "The presubmit error should be fixed once aosp/2896204 automerges to internal",
+      "revId": "043b98684b61c2039b2ceed6e2ccac5b2cf4d56c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
