@@ -196,7 +196,12 @@ cc_library {
         vendor: {
             no_stubs: true,
         },
-    }
+    },
+
+    apex_available: [
+        "//apex_available:platform",
+        "com.android.runtime",
+    ],
 }
 
 cc_library {
@@ -298,8 +303,7 @@ cc_test {
         // These tests include "gtest.h" rather than the usual "gtest/gtest.h".
         "external/googletest/googletest/include/gtest/",
     ],
-    shared_libs: ["libz"],
-    static_libs: ["zlib_google_compression_utils_portable"],
+    static_libs: ["libz", "zlib_google_compression_utils_portable"],
     host_supported: true,
     test_suites: ["device-tests"],
 }
