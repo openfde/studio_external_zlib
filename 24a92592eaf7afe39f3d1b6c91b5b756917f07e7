@@ -16,6 +16,29 @@
       "message": "I\u0027m not sure if there is an easier way to do this, but this seems like the easiest way to make everything work.",
       "revId": "24a92592eaf7afe39f3d1b6c91b5b756917f07e7",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9be92b49_b9885974",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 213,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-04T23:42:22Z",
+      "side": 1,
+      "message": "apex_inherit?",
+      "range": {
+        "startLine": 213,
+        "startChar": 22,
+        "endLine": 213,
+        "endChar": 24
+      },
+      "revId": "24a92592eaf7afe39f3d1b6c91b5b756917f07e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
