@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0f31c66b_021578d1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-01-04T22:13:36Z",
+      "side": 1,
+      "message": "I\u0027m not sure if there is an easier way to do this, but this seems like the easiest way to make everything work.",
+      "revId": "24a92592eaf7afe39f3d1b6c91b5b756917f07e7",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
