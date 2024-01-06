@@ -196,13 +196,25 @@ cc_library {
         vendor: {
             no_stubs: true,
         },
-    }
+    },
 }
 
 cc_library {
     name: "libz_static",
     defaults: ["libz_defaults"],
-    visibility: ["//external/angle"],
+    visibility: [
+        "//external/angle",
+        // Make `libz_static` visible to bionic linker and native_bridge_guest_linker
+        // (The alternative would be to use `libz` directly in static_libs of `linker`)
+        //
+        // The alternative was rejected because of a build system limitation of
+        // using equality of apex_available for stub vs implementation resolution
+        // If `libz` is used by linker, com.android.runtime needs to be added
+        // to its apex_available. This causes `libz` to be linked against implementation
+        // of bionic libraries (e.g. libc), and not stubs.
+        "//bionic/linker",
+        "//frameworks/libs/native_bridge_support/linker",
+    ],
 
     srcs: libz_srcs,
 
@@ -388,7 +400,7 @@ cc_fuzz {
     srcs: ["contrib/tests/fuzzers/streaming_inflate_fuzzer.cc"],
     fuzz_config: {
         libfuzzer_options: ["max_len=256000"],
-    }
+    },
 }
 
 cc_fuzz {
