@@ -196,13 +196,17 @@ cc_library {
         vendor: {
             no_stubs: true,
         },
-    }
+    },
 }
 
 cc_library {
     name: "libz_static",
     defaults: ["libz_defaults"],
-    visibility: ["//external/angle"],
+    visibility: [
+        "//bionic/linker",
+        "//frameworks/libs/native_bridge_support/linker",
+        "//external/angle",
+    ],
 
     srcs: libz_srcs,
 
@@ -388,7 +392,7 @@ cc_fuzz {
     srcs: ["contrib/tests/fuzzers/streaming_inflate_fuzzer.cc"],
     fuzz_config: {
         libfuzzer_options: ["max_len=256000"],
-    }
+    },
 }
 
 cc_fuzz {
