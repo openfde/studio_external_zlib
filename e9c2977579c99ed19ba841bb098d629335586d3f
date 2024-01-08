@@ -24,6 +24,30 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "02b6d8b8_ca3efcb1",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-01-08T21:42:15Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "8cdeac39_dbd4f8d0",
+      "range": {
+        "startLine": 206,
+        "startChar": 8,
+        "endLine": 207,
+        "endChar": 56
+      },
+      "revId": "e9c2977579c99ed19ba841bb098d629335586d3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "c26b0983_110fb8fa",
@@ -37,6 +61,30 @@
       "writtenOn": "2024-01-08T20:25:09Z",
       "side": 1,
       "message": "was this another workaround for the same problem, but for external/angle?",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 218,
+        "endChar": 6
+      },
+      "revId": "e9c2977579c99ed19ba841bb098d629335586d3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "35577e5f_0b9d4239",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-01-08T21:42:15Z",
+      "side": 1,
+      "message": "I am not too familiar with the origin of angle --\u003e libz dependency, so you could be right here. But I think the primary reason is `libz_static` genuinely gets included in both the platform and the runtime apex.\n\nplatform is the trivial one\n\ncom.android.runtime is needed (even before this CL) because of the following dependency chain\n```\ncom.android.runtime\n       |\n       | (binaries)\n       v\n     linker\n       |\n       |  (static_libs)\n       v\n     libz\n       |\n       | (whole_static_libs)\n       v\n     libz_static\n```\n\n(after this CL, `libz` as an intermediate is removed)",
+      "parentUuid": "c26b0983_110fb8fa",
       "range": {
         "startLine": 215,
         "startChar": 4,
