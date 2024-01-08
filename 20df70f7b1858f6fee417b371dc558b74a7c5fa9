@@ -16,6 +16,24 @@
       "message": "Why do we need to do this? Are we adding new feature to bootable/recovery/updater?",
       "revId": "20df70f7b1858f6fee417b371dc558b74a7c5fa9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1a091b9a_b1758f00",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-08T20:32:02Z",
+      "side": 1,
+      "message": "no, i\u0027m switching over updater to libz_stable. if you prefer, i get get rid of this change and just merge the other two changes in the same topic, but it seemed slightly cleaner/more revert-friendly to me to (a) switch updater over to zlib_stable and then (b) disable the new optimization and then (c) update zlib to a problematic version.",
+      "parentUuid": "fbfd5fcc_d8beb677",
+      "revId": "20df70f7b1858f6fee417b371dc558b74a7c5fa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
