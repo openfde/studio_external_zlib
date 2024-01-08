@@ -16,6 +16,24 @@
       "message": "like of visibility lines like this would most likely result in build failures. Is this a new issue? Why are we adding updater to visibility list now?",
       "revId": "c0a5a079d56060291b4b652a598679feb0b21e57",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "75cfa93b_db0102f5",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 224,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-08T20:29:10Z",
+      "side": 1,
+      "message": "so we can switch it over to zlib_stable, so we can avoid the test failures we talked about last year. (see the code comment on L231-234 below, but there are updater tests too.)",
+      "parentUuid": "37a00c60_0a91049c",
+      "revId": "c0a5a079d56060291b4b652a598679feb0b21e57",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
