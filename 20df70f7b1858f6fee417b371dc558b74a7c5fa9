@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fbfd5fcc_d8beb677",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-01-08T19:16:38Z",
+      "side": 1,
+      "message": "Why do we need to do this? Are we adding new feature to bootable/recovery/updater?",
+      "revId": "20df70f7b1858f6fee417b371dc558b74a7c5fa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
