@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e6b3355d_7eaf5153",
+        "filename": "Android.bp",
+        "patchSetId": 4
+      },
+      "lineNbr": 231,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-08T22:31:54Z",
+      "side": 1,
+      "message": "i\u0027ve updated this code comment to be a bit more direct.\n\ni\u0027ll come back in a later patch and remove the duplication of the other flags here --- i was going to do it in this change until i noticed that there are inconsistencies in what we say about -O3 that i\u0027ll need to look into...",
+      "revId": "f87a4c854e03963c1b0b24e344f42dd4b2a4ff7d",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
