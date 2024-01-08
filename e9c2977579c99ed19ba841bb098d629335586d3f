@@ -1,0 +1,50 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8cdeac39_dbd4f8d0",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-08T20:25:09Z",
+      "side": 1,
+      "message": "if we do go this way, this definitely needs a code comment, because these are not like the other one. (and aiui a workaround for a build system bug rather than a genuine dependency.)",
+      "range": {
+        "startLine": 206,
+        "startChar": 8,
+        "endLine": 207,
+        "endChar": 56
+      },
+      "revId": "e9c2977579c99ed19ba841bb098d629335586d3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c26b0983_110fb8fa",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-01-08T20:25:09Z",
+      "side": 1,
+      "message": "was this another workaround for the same problem, but for external/angle?",
+      "range": {
+        "startLine": 215,
+        "startChar": 4,
+        "endLine": 218,
+        "endChar": 6
+      },
+      "revId": "e9c2977579c99ed19ba841bb098d629335586d3f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
