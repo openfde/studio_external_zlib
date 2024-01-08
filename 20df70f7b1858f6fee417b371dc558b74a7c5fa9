@@ -34,6 +34,24 @@
       "parentUuid": "fbfd5fcc_d8beb677",
       "revId": "20df70f7b1858f6fee417b371dc558b74a7c5fa9",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "283941b0_062f979c",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 7,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-01-08T21:10:16Z",
+      "side": 1,
+      "message": "This make sense, can we document the context in commit message?",
+      "parentUuid": "1a091b9a_b1758f00",
+      "revId": "20df70f7b1858f6fee417b371dc558b74a7c5fa9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
