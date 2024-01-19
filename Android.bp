@@ -206,7 +206,6 @@ cc_library {
     name: "libz_static",
     defaults: ["libz_defaults"],
     visibility: [
-        "//external/angle",
         "//system/unwinding/libunwindstack",
     ],
 
