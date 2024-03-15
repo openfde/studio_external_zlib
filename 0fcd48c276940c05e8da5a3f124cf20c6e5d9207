@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3b7beca8_eb5d1461",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-03-15T15:24:46Z",
+      "side": 1,
+      "message": "why this addition?",
+      "revId": "0fcd48c276940c05e8da5a3f124cf20c6e5d9207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
