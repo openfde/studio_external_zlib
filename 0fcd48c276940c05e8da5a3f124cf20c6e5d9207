@@ -34,6 +34,24 @@
       "parentUuid": "3b7beca8_eb5d1461",
       "revId": "0fcd48c276940c05e8da5a3f124cf20c6e5d9207",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8572f696_6362b48d",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1413436
+      },
+      "writtenOn": "2024-03-18T00:56:31Z",
+      "side": 1,
+      "message": "Even not directly referenced from LLNDK, libz is still dependent from llndk library. The one example I found is as below.\n\nlibRS -\u003e libutilscallstack -\u003e libunwindstack -\u003e libdexfile -\u003e libz",
+      "parentUuid": "c10ecd5b_0f771d53",
+      "revId": "0fcd48c276940c05e8da5a3f124cf20c6e5d9207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
