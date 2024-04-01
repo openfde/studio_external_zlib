@@ -1,0 +1,38 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c4979804_ce0abbb5",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 45,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-04-01T23:03:35Z",
+      "side": 1,
+      "message": "(i\u0027m assuming that eventually we\u0027ll have this optimization for riscv64 too, but right now we don\u0027t, and i think explicitly having arm64 and x86_64 sections is a bit clearer than arm and x86, and adding \"64 bit stuff\" anyway. and it\u0027s certainly more future-proof.)",
+      "revId": "8cf22415c20835fe8488dabe84a405061c91b14b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "da84d87c_c9fab9fe",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 49,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-04-01T23:03:35Z",
+      "side": 1,
+      "message": "(this is the bit you\u0027re interested in...)",
+      "revId": "8cf22415c20835fe8488dabe84a405061c91b14b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
