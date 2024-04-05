@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "3a98c086_519c916a",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-04-05T17:03:11Z",
+      "side": 1,
+      "message": "shouldn\u0027t that mean these get deleted? or are you adding all the new copies before you start removing the old ones?",
+      "revId": "cca7acf900d0183389a23e16056d166554174328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
