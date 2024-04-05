@@ -34,6 +34,24 @@
       "parentUuid": "3a98c086_519c916a",
       "revId": "cca7acf900d0183389a23e16056d166554174328",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "b8267c35_dde99d03",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-04-05T17:28:01Z",
+      "side": 1,
+      "message": "i assumed so, but these files tend to be treated as \"append-only\" and the most recent patch _i_ uploaded was removing something that hadn\u0027t been needed for years, so i thought i\u0027d check...",
+      "parentUuid": "c9fd5676_dc077899",
+      "revId": "cca7acf900d0183389a23e16056d166554174328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
