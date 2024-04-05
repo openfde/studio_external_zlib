@@ -16,6 +16,24 @@
       "message": "shouldn\u0027t that mean these get deleted? or are you adding all the new copies before you start removing the old ones?",
       "revId": "cca7acf900d0183389a23e16056d166554174328",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c9fd5676_dc077899",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 235,
+      "author": {
+        "id": 1710792
+      },
+      "writtenOn": "2024-04-05T17:06:24Z",
+      "side": 1,
+      "message": "My plan of action:\n\n1. add all necessary visibility rules to aosp\n2. Perform the big migration on git_main\n3. rm -rf non-AB code from aosp\n\nSo, before step 3, both visibility rules need to exist.",
+      "parentUuid": "3a98c086_519c916a",
+      "revId": "cca7acf900d0183389a23e16056d166554174328",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
