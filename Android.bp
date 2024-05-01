@@ -45,9 +45,9 @@ cflags_arm = [
 cflags_arm64 = cflags_arm + ["-DINFLATE_CHUNK_READ_64LE"]
 
 cflags_riscv64 = [
-    // TODO: test and enable these.
-    // "-DRISCV_RVV",
-    // "-DADLER32_SIMD_RVV",
+    "-DRISCV_RVV",
+    "-DDEFLATE_SLIDE_HASH_RVV",
+    "-DADLER32_SIMD_RVV",
 ]
 
 // The *host* x86 configuration (with *lower* CPU feature requirements).
