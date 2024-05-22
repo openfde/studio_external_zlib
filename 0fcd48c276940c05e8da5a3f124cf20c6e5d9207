@@ -52,6 +52,24 @@
       "parentUuid": "c10ecd5b_0f771d53",
       "revId": "0fcd48c276940c05e8da5a3f124cf20c6e5d9207",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "dadcbcd5_31fd6a1c",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 179,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-05-22T21:28:39Z",
+      "side": 1,
+      "message": "ugh. we should really do something about this, but i can\u0027t argue with \"not a regression\", so...",
+      "parentUuid": "8572f696_6362b48d",
+      "revId": "0fcd48c276940c05e8da5a3f124cf20c6e5d9207",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
