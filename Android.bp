@@ -206,6 +206,12 @@ cc_library {
         vendor: {
             no_stubs: true,
         },
+        android: {
+            // Without this change, the performance of zlib is reduced.
+            lto: {
+                thin: true,
+            },
+        },
     },
 }
 
