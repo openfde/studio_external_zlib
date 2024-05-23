@@ -16,6 +16,24 @@
       "message": "I\u0027m not sure if we want to submit this as is, but it does fix the performance regression. Let me know if we want a different solution, or this should be handled some different way.\n\nAdding Stephen since he always likes to know about compiler issues and this might come up in other forms.",
       "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f5aeb79b_ac67bd3c",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2024-05-23T22:34:17Z",
+      "side": 1,
+      "message": "This is the right fix, let\u0027s submit this.  We are working on enabling this behavior by default.  This local property can be removed/cleaned-up after that.",
+      "parentUuid": "d6df2f9b_87b8762b",
+      "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
