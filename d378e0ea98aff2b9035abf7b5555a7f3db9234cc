@@ -34,6 +34,40 @@
       "parentUuid": "d6df2f9b_87b8762b",
       "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "926c7f9a_4825ae76",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-05-24T11:48:12Z",
+      "side": 1,
+      "message": "(stick this in a separate `target:` to make it clear that this bit is nothing to do with the other stuff in this `target:` [or the big comment above this `target:`]...)",
+      "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d0803b95_0fd46888",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-05-24T11:48:12Z",
+      "side": 1,
+      "message": "(should this comment be more in the style of \"// TODO: This is to work around b/24465209. Remove after root cause is fixed.\" on L123? what actually changed to cause a regression here? the comment on the bug said \"We have a KI that some vectorization optimizations are missed with Global ThinLTO (we\u0027re working on a fix). Can you try adding lto: { thin: true } to libz and check whether that makes a difference?\" but the docs claim that global thinlto was a _U_ change, and U is the \"good\" build?)",
+      "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
