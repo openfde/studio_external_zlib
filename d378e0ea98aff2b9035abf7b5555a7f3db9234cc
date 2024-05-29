@@ -89,6 +89,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "1bce7125_01ec108a",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-05-29T23:48:09Z",
+      "side": 1,
+      "message": "Okay, I added another default see if this is more explicit about how this should work.",
+      "parentUuid": "296490a7_2a748264",
+      "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d0803b95_0fd46888",
@@ -120,6 +138,24 @@
       "side": 1,
       "message": "Good point, I don\u0027t know if it should be a TODO, but I am seeing if there is a bug for this.",
       "parentUuid": "d0803b95_0fd46888",
+      "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7ccb855_02dda12d",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 210,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-05-29T23:48:09Z",
+      "side": 1,
+      "message": "Added a TODO and references the bug that makes thin lto the default.",
+      "parentUuid": "b7dd43cb_7f4da027",
       "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
