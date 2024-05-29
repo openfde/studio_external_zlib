@@ -73,6 +73,24 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "296490a7_2a748264",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 209,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-05-29T13:01:23Z",
+      "side": 1,
+      "message": "oh, weird, i didn\u0027t know that. yeah, in that case maybe pull it in from a separate cc_defaults \"bug_123456_workaround\" or something? (because you definitely can have multiple \"defaults\"es :-) )",
+      "parentUuid": "c915ad18_d0450ae9",
+      "revId": "d378e0ea98aff2b9035abf7b5555a7f3db9234cc",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "d0803b95_0fd46888",
         "filename": "Android.bp",
         "patchSetId": 1
