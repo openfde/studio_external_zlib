@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "33f4ebb8_9491836a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1069898
+      },
+      "writtenOn": "2024-06-01T23:39:27Z",
+      "side": 1,
+      "message": "PTAL, I verified this is the source of the regression",
+      "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
