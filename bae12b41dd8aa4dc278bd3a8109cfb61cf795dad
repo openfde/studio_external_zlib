@@ -33,6 +33,23 @@
       "message": "Let me look at this to figure out what might be wrong. If I can\u0027t figure it out, we can still go through with this.",
       "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "bc8409df_ece0c3ed",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2024-06-03T20:43:33Z",
+      "side": 1,
+      "message": "Looking at the failure, it\u0027s related to ARM32.  We have disabled LTO for 32-bit globally.  We should switch libz to enable LTO optimization only for 64-bit (LTO is off for 32-bit).\n\n```\nbuild/soong/cc/lto.go:\n\n else if ctx.Arch().ArchType.Multilib \u003d\u003d \"lib32\" {\n\t\t// LP32 has many subtle issues and less test coverage.\n\t\tltoDefault \u003d false\n\t}\n```",
+      "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
