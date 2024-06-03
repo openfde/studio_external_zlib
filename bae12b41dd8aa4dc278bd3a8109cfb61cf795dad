@@ -68,6 +68,24 @@
       "parentUuid": "bc8409df_ece0c3ed",
       "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e46b1cd2_252d8ddb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2024-06-03T20:50:57Z",
+      "side": 1,
+      "message": "We have disabled it globally for 32-bit but it is possible to opt into - which is what cferris\u0027s original change did.  We could consider just hard-wiring no-lto for arm32 despite opt-ins to exactly prevent accidents like this - @yikong@google.com any thoughts?",
+      "parentUuid": "c7b5a90a_fdd3087d",
+      "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
