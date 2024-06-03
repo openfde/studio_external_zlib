@@ -50,6 +50,24 @@
       "message": "Looking at the failure, it\u0027s related to ARM32.  We have disabled LTO for 32-bit globally.  We should switch libz to enable LTO optimization only for 64-bit (LTO is off for 32-bit).\n\n```\nbuild/soong/cc/lto.go:\n\n else if ctx.Arch().ArchType.Multilib \u003d\u003d \"lib32\" {\n\t\t// LP32 has many subtle issues and less test coverage.\n\t\tltoDefault \u003d false\n\t}\n```",
       "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c7b5a90a_fdd3087d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-03T20:45:49Z",
+      "side": 1,
+      "message": "\u003e We should switch libz to enable LTO optimization only for 64-bit (LTO is off for 32-bit).\n\nshould we, or should we fix the build system to make LTO a no-op on arm32? or is that not what you were implying by \"We have disabled LTO for 32-bit globally\" (because i\u0027d argue \"oh no you haven\u0027t --- cferris\u0027 change proves not!\" :-) ).",
+      "parentUuid": "bc8409df_ece0c3ed",
+      "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
