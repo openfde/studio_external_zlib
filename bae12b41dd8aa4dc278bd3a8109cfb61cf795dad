@@ -86,6 +86,24 @@
       "parentUuid": "c7b5a90a_fdd3087d",
       "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7aa046ad_20bdf86d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1087625
+      },
+      "writtenOn": "2024-06-04T00:31:18Z",
+      "side": 1,
+      "message": "LTO has performance benefits, and I think we should allow well-tested projects, like libart, to take advantage of it. Additionally, LTO is a must for CFI...",
+      "parentUuid": "e46b1cd2_252d8ddb",
+      "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
