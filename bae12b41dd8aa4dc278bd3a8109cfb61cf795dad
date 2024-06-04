@@ -104,6 +104,24 @@
       "parentUuid": "e46b1cd2_252d8ddb",
       "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9758aada_0fe38d60",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-04T11:42:40Z",
+      "side": 1,
+      "message": "yeah, if there are teams opting-in (who understand arm\u0027s level of support for anything 32-bit), that\u0027s fair enough.",
+      "parentUuid": "7aa046ad_20bdf86d",
+      "revId": "bae12b41dd8aa4dc278bd3a8109cfb61cf795dad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ],
   "submitRequirementResults": [
