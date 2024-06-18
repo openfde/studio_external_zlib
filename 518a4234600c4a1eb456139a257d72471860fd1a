@@ -16,6 +16,24 @@
       "message": "Looks like valid build failures. I wonder if the workaround should be using android_arm and android_x86. But I\u0027m not sure.",
       "revId": "518a4234600c4a1eb456139a257d72471860fd1a",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4ff7d774_b0e70fc6",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-06-18T20:59:56Z",
+      "side": 1,
+      "message": "yeah, i\u0027ve sent out another bionic change and added ccross as the reviewer to sign off on the right way to do this. (it hadn\u0027t occurred to me that \"arch: x86\" includes Win32!)",
+      "parentUuid": "71a0b915_7c195e4e",
+      "revId": "518a4234600c4a1eb456139a257d72471860fd1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
