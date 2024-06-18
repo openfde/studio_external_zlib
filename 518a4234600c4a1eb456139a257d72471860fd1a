@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "71a0b915_7c195e4e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1019050
+      },
+      "writtenOn": "2024-06-18T20:45:26Z",
+      "side": 1,
+      "message": "Looks like valid build failures. I wonder if the workaround should be using android_arm and android_x86. But I\u0027m not sure.",
+      "revId": "518a4234600c4a1eb456139a257d72471860fd1a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
