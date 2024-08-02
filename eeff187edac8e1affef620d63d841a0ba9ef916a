@@ -3,6 +3,29 @@
     {
       "unresolved": true,
       "key": {
+        "uuid": "a4d6bcc9_ee39f1b9",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 1
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-02T11:43:08Z",
+      "side": 1,
+      "message": "also ... this doesn\u0027t make much sense, and is something i\u0027d push back on for any external/ project that _wasn\u0027t_ already part of the ndk (this is a rare exception).",
+      "range": {
+        "startLine": 9,
+        "startChar": 224,
+        "endLine": 9,
+        "endChar": 306
+      },
+      "revId": "eeff187edac8e1affef620d63d841a0ba9ef916a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
         "uuid": "cda449a1_7ccce146",
         "filename": "/PATCHSET_LEVEL",
         "patchSetId": 1
