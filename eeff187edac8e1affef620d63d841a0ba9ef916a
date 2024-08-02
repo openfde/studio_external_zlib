@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cda449a1_7ccce146",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-02T11:41:19Z",
+      "side": 1,
+      "message": "you shouldn\u0027t need libz_static. just use libz. (which is in the ndk anyway, so fine.)",
+      "revId": "eeff187edac8e1affef620d63d841a0ba9ef916a",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
