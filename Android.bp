@@ -207,6 +207,11 @@ cc_library {
     },
 
     afdo: true,
+
+    apex_available: [
+        "//apex_available:platform",
+        "//apex_available:anyapex",
+    ],
 }
 
 cc_library {
@@ -220,10 +225,8 @@ cc_library {
     min_sdk_version: "apex_inherit",
 
     apex_available: [
-        "com.android.art",
-        "com.android.art.debug",
-        "com.android.runtime",
         "//apex_available:platform",
+        "//apex_available:anyapex",
     ],
 }
 
