@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "28cc8eac_bee149c6",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-08-29T06:55:39Z",
+      "side": 1,
+      "message": "Hey Spandan, I had to work around this( https://cs.android.com/android/platform/superproject/+/android14-qpr3-release:build/soong/cc/cc.go;l\u003d3513) to fix the build error for coverage targets. (See the Checks tab.)\n\nCan you help me if there\u0027s a better way?",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
