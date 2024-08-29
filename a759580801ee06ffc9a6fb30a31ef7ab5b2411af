@@ -22,6 +22,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "1ee29f4c_d207c48c",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-29T18:20:53Z",
+      "side": 1,
+      "message": "I vaguely remember running into this issue when trying to deprecate the baseline apex_available map (b/281077552#comment51)\n\nMy understanding of the error logs is that coverage builds require some libc symbols which are versioned as `LIBC_PRIVATE`? If so, I think we could either\n1. Upgrade `__umoddi3; # x86` from `LIBC_PRIVATE` to `LIBC` in libc\u0027s [map.txt](https://source.corp.google.com/h/googleplex-android/platform/superproject/main/+/main:bionic/libc/libc.map.txt;l\u003d1764?q\u003d__umoddi3%20f:map.txt\u0026ct\u003dos\u0026sq\u003drepo:googleplex-android%2Fplatform%2Fsuperproject%2Fmain%20b:main) file\n2. Or, if this symbol is intended to be private, maybe we should skip stubs on coverage builds altogether? https://r.android.com/3247536\n\nSadaf/Elliott, would you have thoughts on option 1?",
+      "parentUuid": "28cc8eac_bee149c6",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
