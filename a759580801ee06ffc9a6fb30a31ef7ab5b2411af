@@ -166,6 +166,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "fb31a843_62d7e157",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-29T20:50:56Z",
+      "side": 1,
+      "message": "Hi Pirama, I believe the repro steps would be\n1. Download aosp/3249711\n2. Add the following to `libz`\u0027s Android.bp\n```\napex_available: [\"//apex_available:platform\", \"com.android.runtime\"]\n```\n(Jooyung\u0027s workaround adds a third entry to this list to prevent this error)\n3. \n```\n$ lunch aosp_cf_x86_64_phone-trunk_staging-userdebug\n$ CLANG_COVERAGE\u003dtrue NATIVE_COVERAGE_PATHS\u003d\"*\" m zlib_tests\n```",
+      "parentUuid": "340d3c9d_9e699c09",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
