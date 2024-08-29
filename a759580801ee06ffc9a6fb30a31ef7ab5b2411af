@@ -46,6 +46,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c85cfadb_d093b281",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-29T20:23:16Z",
+      "side": 1,
+      "message": "sadly your linked build log has expired... does anyone have a current build failure? needing `__umoddi3` sounds like there\u0027s a deeper problem with your build (and one you should talk to the toolchain folks about first).",
+      "parentUuid": "1ee29f4c_d207c48c",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
