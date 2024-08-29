@@ -94,6 +94,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9ffe1f49_f64b4319",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-29T20:29:13Z",
+      "side": 1,
+      "message": "Hi Elliott, here is a link to an unexpired build log https://android-build.corp.google.com/artifact/pending/P80054078/aosp_cf_x86_64_phone-trunk_staging-userdebug_coverage/latest/view/logs%2Fbuild_error.log.\n\n(I have also created a paste of the failing cmd for future tracebility https://paste.googleplex.com/5516422844514304)",
+      "parentUuid": "72b07c4a_f07d5b10",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
