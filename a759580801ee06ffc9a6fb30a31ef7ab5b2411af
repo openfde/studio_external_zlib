@@ -334,6 +334,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "84fb2a75_b7344239",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-30T19:27:03Z",
+      "side": 1,
+      "message": "\u003e Another option might be to update libc\u0027s apex_available and remove //apex_available:platform (https://r.android.com/3248918)\n\nthat seems orthogonally reasonable :-)\n\n\u003e imo, this should not be necessary if we go with any of the other options.\n\nyeah, i think i\u0027d rather remove libz_static. it\u0027s a weird historical artifact. (and making coverage builds reliant on it would seem like a retrograde step.)\n\nwhen you say \"any of the other options\", is https://r.android.com/3248918 one of those options?",
+      "parentUuid": "a988be6b_dc466362",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
