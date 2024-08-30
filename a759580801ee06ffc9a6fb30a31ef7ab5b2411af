@@ -190,6 +190,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "c12f3445_5e5c55d4",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-08-30T00:33:21Z",
+      "side": 1,
+      "message": "Thanks all for taking look at this.\n\nIMO, this is kind of a corner case bug in the build system that it relies on heuristic of comparing the apex_available lists to decide whether to use stub/impl. In most cases it works, but here, `linker` is an exception because it links to libz statically while libz is supposed to be used as shared. \n\nAn alternative to this workaround is `linker` linking `libz_static` directly. That way, we won\u0027t have this problem. (need to modify its visibility).\n\nBut, having a third/dummy entry like in this change seems to be an easy workaround.",
+      "parentUuid": "fb31a843_62d7e157",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
