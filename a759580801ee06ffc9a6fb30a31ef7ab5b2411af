@@ -214,6 +214,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "4d81be13_7929b19a",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1058860
+      },
+      "writtenOn": "2024-08-30T05:27:41Z",
+      "side": 1,
+      "message": "I agree with jooyung@\u0027s analysis that this is due to inconsistencies in the build rules when choosing stub vs. implementations of libc (details below).  I\u0027ll let you all figure out how to resolve the inconsistency.\n\n---------------------------------------\n\n`__umoddi3` is needed by  the coverage runtime, `libclang_rt.profile` and is defined by compiler-rt builtins, `libclang_rt.builtins`.\n\nWhile linking coverage-enabled `libz.so`, the \"implementation\" version of `libc` is used, which defines `__umoddi3`.  So `libz.so` has an undefined symbol, `__umoddi3@LIBC_PRIVATE`.\n\nWhile linking coverage-enabled `zlib_tests` links against the stub `libc`, which doesn\u0027t define `__umoddi3`, so linker will use the definition from `libclang_rt.builtin`.  But the build also uses `--no-allow-shlib-undefined`, which causes the linker to try and resolve all undefined symbols in the shared libraries inputs - including the undefined `__umoddi3@LIBC_PRIVATE` from `libz.so`.  The stub libc.so used in this link doesn\u0027t provide this symbol, hence the error.",
+      "parentUuid": "c12f3445_5e5c55d4",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
