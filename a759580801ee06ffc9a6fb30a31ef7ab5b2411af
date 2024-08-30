@@ -310,6 +310,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a988be6b_dc466362",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-30T17:57:29Z",
+      "side": 1,
+      "message": "\u003e While linking coverage-enabled libz.so, the \"implementation\" version of libc is used, which defines __umoddi3. So libz.so has an undefined symbol, __umoddi3@LIBC_PRIVATE.\n\nThanks Pirama for the detailed explanation. This is indeed a limitation in the current heuristics used by the build system to determine stub/impl boundaries. \n\nI think we should fix these heuristics in soong, but I do not have a good idea how. We could special case `libz` in `build/soong` or go with this CL as a workaround.\n\nAnother option might be to update `libc`\u0027s `apex_available` and remove //apex_available:platform (https://r.android.com/3248918)\n\n\u003e why does that help? (tbh, i though libz_static was a now-dead hack that we could just remove?)\n\nElliott, I think the current build graph is\n```\nlinker --(static)--\u003e libz --(whole_static)--\u003e libz_static \n```\n\n`build/soong` implicitly adds `com.android.runtime` to the `apex_available` of `libz`. Making this explicit in libz`s Android.bp causes soong to link libz against libc\u0027s impl incorrectly due to imperfect heursistics.\n\nIf we change the build graph to\n```\nlinker --(static)--\u003e libz_static\n```\n\nwe sidestep this issue. imo, this should not be necessary if we go with any of the other options.",
+      "parentUuid": "482c70bc_c768945b",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
