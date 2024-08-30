@@ -358,6 +358,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "a106ff00_11a30aab",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-30T20:28:10Z",
+      "side": 1,
+      "message": "\u003e that seems orthogonally reasonable :-)\n\nThanks! There seem to be some presubmit errors though (possibly caused by the symlink to libc.so no longer getting installed). I am debugging them now.\n\n\u003e when you say \"any of the other options\", is https://r.android.com/3248918 one of those options?\n\nYes. I believe with https://r.android.com/3248918 (after I debug the presubmit issues), we should not need `libz_static` or other workarounds.\n\nRemoving `libz_static` SGTM. I removed its usages as part b/323067797, but did not delete the soong module. I have reopened this bug.",
+      "parentUuid": "84fb2a75_b7344239",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
