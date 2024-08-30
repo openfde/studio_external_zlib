@@ -286,6 +286,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "482c70bc_c768945b",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-30T14:05:28Z",
+      "side": 1,
+      "message": "(at an even higher level, _why_ does the x86 linker need this but the arm32 linker doesn\u0027t?! it looks like it\u0027s in `_ZN11unwindstack7DwarfOpIjE6op_modEv` which just does a 32-bit mod on arm32 but seems to want to do a 64-bit mod on x86? +cferris)",
+      "parentUuid": "329b1814_4211bed3",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
