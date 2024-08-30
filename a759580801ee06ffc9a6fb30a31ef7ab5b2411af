@@ -262,6 +262,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "329b1814_4211bed3",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-08-30T13:56:25Z",
+      "side": 1,
+      "message": "\u003e An alternative to this workaround is linker linking libz_static directly. That way, we won\u0027t have this problem.\n\nwhy does that help? (tbh, i though libz_static was a now-dead hack that we could just remove?)\n\n\u003e While linking coverage-enabled libz.so, the \"implementation\" version of libc is used, which defines __umoddi3. So libz.so has an undefined symbol, __umoddi3@LIBC_PRIVATE.\n\nis there any better way we can express this \"we sort-of export these for binary backwards compatibility with ancient apps on Play, but _nothing_ should be linking against these when linking today\"?",
+      "parentUuid": "2a77130d_4c2fa47e",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
