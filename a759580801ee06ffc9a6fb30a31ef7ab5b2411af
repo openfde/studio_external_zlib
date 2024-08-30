@@ -238,6 +238,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2a77130d_4c2fa47e",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-08-30T06:50:39Z",
+      "side": 1,
+      "message": "Thanks Pirama for detailed explanation.\n\n\u003e While linking coverage-enabled libz.so, the \"implementation\" version of libc is used, which defines __umoddi3. So libz.so has an undefined symbol, __umoddi3@LIBC_PRIVATE.\n\nSo, the problem is coverage-enabled libz using the libc\u0027s __umoddi3, right? That aligns my understanding. libz should be linked to libc\u0027s stub so that it uses compiler builtin __umoddi3, not libc\u0027s.\n\nSpandan, it looks like we need to fix the stub/impl selection logic. (I don\u0027t know how ;-) probably, another allowlist/denylist?). I\u0027m also fine with the workaround (this change) because it\u0027s quite unusual case.",
+      "parentUuid": "4d81be13_7929b19a",
+      "range": {
+        "startLine": 200,
+        "startChar": 7,
+        "endLine": 201,
+        "endChar": 50
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
