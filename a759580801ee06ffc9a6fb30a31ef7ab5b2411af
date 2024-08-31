@@ -382,6 +382,29 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a626ea95_15aa7e2b",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-08-31T02:27:49Z",
+      "side": 1,
+      "message": "I believe this dummy entry should not be necessary with this in-review CL topic https://android-review.git.corp.google.com/q/topic:%22platform_available_libc%22",
+      "range": {
+        "startLine": 205,
+        "startChar": 8,
+        "endLine": 205,
+        "endChar": 90
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
