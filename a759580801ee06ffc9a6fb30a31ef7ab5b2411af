@@ -405,6 +405,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "0cdebc11_30923ddb",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-09-02T01:46:38Z",
+      "side": 1,
+      "message": "Thanks Spandan. But I\u0027d like to keep this dummy entry to avoid accidental breakage in the future. With the current heuristic in place, adding `//apex_available:platform` to libc for some reason will break this and it\u0027ll be very hard to reason why. What do you think?",
+      "parentUuid": "a626ea95_15aa7e2b",
+      "range": {
+        "startLine": 205,
+        "startChar": 8,
+        "endLine": 205,
+        "endChar": 90
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
