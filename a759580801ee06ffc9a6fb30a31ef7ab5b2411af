@@ -429,6 +429,30 @@
       },
       "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7d4d50c6_90f782c2",
+        "filename": "Android.bp",
+        "patchSetId": 2
+      },
+      "lineNbr": 205,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-03T12:25:53Z",
+      "side": 1,
+      "message": "i think that\u0027s thinking about this the wrong way --- if something changes to make this useful in future, _that\u0027s a bug_, and we definitely want to investigate that, not sweep it under the carpet accidentally by having something like this lying around.",
+      "parentUuid": "0cdebc11_30923ddb",
+      "range": {
+        "startLine": 205,
+        "startChar": 8,
+        "endLine": 205,
+        "endChar": 90
+      },
+      "revId": "a759580801ee06ffc9a6fb30a31ef7ab5b2411af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
