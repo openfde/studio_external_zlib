@@ -16,6 +16,24 @@
       "message": "what\u0027s this line for?",
       "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "952a28f8_33517ca0",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-09-05T01:30:39Z",
+      "side": 1,
+      "message": "- com.android.runtime for linker in com.android.runtime apex\n- //apex_available:platform to be installed in read-only partitions like /system, /product, etc.",
+      "parentUuid": "769b36a0_916d70bc",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
