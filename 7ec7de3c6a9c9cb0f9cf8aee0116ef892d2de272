@@ -52,6 +52,24 @@
       "parentUuid": "952a28f8_33517ca0",
       "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "95b7d3e4_d498bd10",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-06T14:34:00Z",
+      "side": 1,
+      "message": "so if you have no `apex_available` that\u0027s _implicitly_ \"//apex_available:platform\"?",
+      "parentUuid": "bfbd0e54_57ec2bca",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
