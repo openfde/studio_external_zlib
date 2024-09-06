@@ -70,6 +70,24 @@
       "parentUuid": "bfbd0e54_57ec2bca",
       "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "7c27a040_51736f2f",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 202,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-09-06T23:53:42Z",
+      "side": 1,
+      "message": "Yes, if not set, not available to apex. in other words, `apex_available`\u0027s default value is `//apex_available:platform` (for platform only, not available to any apexes)",
+      "parentUuid": "95b7d3e4_d498bd10",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
