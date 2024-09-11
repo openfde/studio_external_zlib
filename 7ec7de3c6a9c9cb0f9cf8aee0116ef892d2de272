@@ -52,6 +52,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "6a2af2d9_1a3ad0ef",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-11T21:50:11Z",
+      "side": 1,
+      "message": "yeah, i don\u0027t like it, but it seems like our build system as-is paints us into this unfortunate corner where we can\u0027t say precisely what we want to say :-(\n\nplus \"not a regression\" given the existing hack in soong itself...",
+      "parentUuid": "2b583461_c59d2b88",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "769b36a0_916d70bc",
