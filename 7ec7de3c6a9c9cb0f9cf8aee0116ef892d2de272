@@ -70,6 +70,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "8022f16d_b73a2496",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-09-12T02:27:01Z",
+      "side": 1,
+      "message": "Hey Elliott, thanks for +2.\n\n\u003e yeah, i don\u0027t like it, but it seems like our build system as-is paints us into this unfortunate corner where we can\u0027t say precisely what we want to say :-(\n\nCan you elaborate on what you don\u0027t like or what you want to say? The workaround I added in the patchset#2 was removed and the two entries (com.android.runtime and //apex_available:platform) explain the exact situation: libz is used by the runtime and platform. If this isn\u0027t what you want, we\u0027d better fix it.",
+      "parentUuid": "6a2af2d9_1a3ad0ef",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "769b36a0_916d70bc",
