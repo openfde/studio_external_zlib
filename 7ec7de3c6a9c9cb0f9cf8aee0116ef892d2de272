@@ -88,6 +88,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "99a06013_862c0092",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-12T20:39:07Z",
+      "side": 1,
+      "message": "it\u0027s not _wrong_, it\u0027s just unreadable... to the extent that i genuinely don\u0027t know what it means in practice. the \"com.android.runtime\" seems a bit too vague (given that we want to say \"this is allowed to be statically linked into the linker, and nothing else\"; i _think_ what\u0027s written here would also allow us to ship a _copy_ to libz.so too, right? or statically link it into everything in the apex?).\n\nbut that\u0027s actually really specific in comparison to \"//apex_available:platform\", which (aiui) means \"anyone can statically link this\" (which is _probably_ a mistake?), though at least \"anyone can dynamically link this\" is actually \"fair enough\" in this weird special case of \"a library that was accidentally included in the NDK before anyone was paying attention to such things\" :-/ (it bothers me more with just about any _other_ library in external, because none of them were accidentally included in the NDK and just problems we have to live with forever anyway!)",
+      "parentUuid": "8022f16d_b73a2496",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "769b36a0_916d70bc",
