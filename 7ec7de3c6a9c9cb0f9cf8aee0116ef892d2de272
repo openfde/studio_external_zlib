@@ -142,6 +142,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "7d527a49_c3e814bd",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-09-13T17:42:02Z",
+      "side": 1,
+      "message": "IIUC, would the expected behavior be that no soong modules except `linker` can include `libz` statically? I believe soong has a [check](https://source.corp.google.com/h/googleplex-android/platform/build/soong/+/0583c7585eaf33284d4f81b5f4bf09c825c1dc33:apex/apex.go;l\u003d2665-2679;drc\u003dc264223e96cc82a10737beb969260fe034d46629;bpv\u003d1;bpt\u003d0) to prevent such dependency chains. \n\nThe check prevents api providing libraries like `libz` from being statically included in other apex libraries/binaries. The check allowlists `linker`, since dynamic linking is not possible for linker itself.\n\nI believe this is done only for apexes, and not for platform binaries though...",
+      "parentUuid": "bb27cd67_58342136",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "769b36a0_916d70bc",
