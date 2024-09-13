@@ -1,6 +1,23 @@
 {
   "comments": [
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "d5ab21a3_5c1f38bc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-09-13T17:43:29Z",
+      "side": 1,
+      "message": "Thanks! I think this is more representative of the apex_availability",
+      "revId": "cd5d11385e26d7ad756f887d6ccb9fc1bc9dd5ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "d4734acc_1a3f0c5d",
@@ -14,6 +31,24 @@
       "writtenOn": "2024-09-13T13:47:34Z",
       "side": 1,
       "message": "(can we put a `visibility: [\"//bionic/linker:linker\"],` in here too?)",
+      "revId": "cd5d11385e26d7ad756f887d6ccb9fc1bc9dd5ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2e7b5ca2_95ddaf35",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1878380
+      },
+      "writtenOn": "2024-09-13T17:43:29Z",
+      "side": 1,
+      "message": "visibility currently is not configurable, since they are expanded in the prearch mutator phase (before the static and shared variants have been created).\n\nBut I think we can change this implementation in soong to support this.",
+      "parentUuid": "d4734acc_1a3f0c5d",
       "revId": "cd5d11385e26d7ad756f887d6ccb9fc1bc9dd5ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
