@@ -106,6 +106,24 @@
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "241a79d9_55f044eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1415877
+      },
+      "writtenOn": "2024-09-13T05:07:19Z",
+      "side": 1,
+      "message": "\u003e i genuinely don\u0027t know what it means in practice. the \"com.android.runtime\" seems a bit too vague. \n\n`apex_available` is similar to other `*_available` properties(e.g. vendor_available). What it says is that the module can be built for the corresponding **variant**. For example, `vendor_available: true` means, the module can be built as a vendor variant as well as system variant. We can limit this to **vendor-only**, by saying `vendor: true`. For apex variants, it\u0027s a list of APEXes because there are many APEXes. We added the pseudo APEX name `//apex_available:platform` to handle the case of non-APEX variant (instead of adding another property `apex_specific: true`). \n\n\u003e  we want to say \"this is allowed to be statically linked into the linker, and nothing else\"\n\nAfaik, it can be described using `visibility` (e.g. `visibility: [\"//bionic/linker:linker\"]`), but the visibility can\u0027t be configured variant-wise .\n\nIdeally, it looks like the following would be closer to your needs:\n```\ncc_library_static {\n  name: \"libz_static\",\n  visibility: [\"//bionic/linker:linker\"],\n  apex_availble: [\"com.android.runtime\"],\n  ...\n}\ncc_library_shared {\n  name: \"libz\",\n  // No apex can have a copy of libz.so.\n  // Nothing can link libz statically.\n  ...\n}\n```\n\nIf you don\u0027t want `libz_static`, probably the following is the best I can think of:\n```\ncc_library {\n  name: \"libz\",\n  static: {\n    // \"linker\" in the runtime apex is the only entity that\u0027s allowed to link statically to libz.\n    apex_available: [\"com.android.runtime\"],\n  },\n  ...\n}\n```",
+      "parentUuid": "99a06013_862c0092",
+      "revId": "7ec7de3c6a9c9cb0f9cf8aee0116ef892d2de272",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "769b36a0_916d70bc",
