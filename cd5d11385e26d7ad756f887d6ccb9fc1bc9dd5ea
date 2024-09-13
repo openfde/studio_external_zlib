@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "d4734acc_1a3f0c5d",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-13T13:47:34Z",
+      "side": 1,
+      "message": "(can we put a `visibility: [\"//bionic/linker:linker\"],` in here too?)",
+      "revId": "cd5d11385e26d7ad756f887d6ccb9fc1bc9dd5ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
