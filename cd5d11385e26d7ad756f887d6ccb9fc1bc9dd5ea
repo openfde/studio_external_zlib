@@ -51,6 +51,24 @@
       "parentUuid": "d4734acc_1a3f0c5d",
       "revId": "cd5d11385e26d7ad756f887d6ccb9fc1bc9dd5ea",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "57afd123_b6c3a822",
+        "filename": "Android.bp",
+        "patchSetId": 1
+      },
+      "lineNbr": 201,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-09-17T15:39:13Z",
+      "side": 1,
+      "message": "ack. let me know if/when that changes and i\u0027ll tighten this up :-)",
+      "parentUuid": "2e7b5ca2_95ddaf35",
+      "revId": "cd5d11385e26d7ad756f887d6ccb9fc1bc9dd5ea",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
