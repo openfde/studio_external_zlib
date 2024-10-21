@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "814b3144_fbe35040",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2024-10-21T23:01:22Z",
+      "side": 1,
+      "message": "this should probably be fixed upstream, and then we sync? and it looks like he\u0027s still in OWNERS upstream: https://chromium.googlesource.com/chromium/src/third_party/zlib/+/refs/heads/main/OWNERS",
+      "revId": "a0aca0d93e81abf9ef4819e9ee3ac043494ebc65",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
