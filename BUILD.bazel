@@ -1,0 +1,217 @@
+# Description:
+#   zlib is a general purpose data compression library.
+load("@rules_license//rules:license.bzl", "license")
+
+package(
+    default_applicable_licenses = [":license"],
+    default_visibility = ["//visibility:public"],
+)
+
+license(
+    name = "license",
+    package_name = "zlib",
+)
+
+licenses(["notice"])
+exports_files(["LICENSE"])
+
+config_setting(
+    name = "linux_aarch64",
+    constraint_values = [
+        "@platforms//cpu:aarch64",
+        "@platforms//os:linux",
+    ],
+)
+
+config_setting(
+    name = "linux_x86_64",
+    constraint_values = [
+        "@platforms//cpu:x86_64",
+        "@platforms//os:linux",
+    ],
+)
+
+config_setting(
+    name = "osx_apple",
+    constraint_values = [
+        "@platforms//os:osx",
+        "@platforms//cpu:aarch64",
+    ],
+)
+
+config_setting(
+    name = "osx_intel",
+    constraint_values = [
+        "@platforms//os:osx",
+        "@platforms//cpu:x86_64",
+    ],
+)
+
+config_setting(
+    name = "windows_x86_64",
+    constraint_values = [
+        "@platforms//cpu:x86_64",
+        "@platforms//os:windows",
+    ],
+)
+
+ZLIB_DEFINES = ["_LARGEFILE64_SOURCE=1"] + select({
+    ":linux_aarch64": [
+        "INFLATE_CHUNK_SIMD_NEON",
+        "ADLER32_SIMD_NEON",
+        "INFLATE_CHUNK_READ_64LE",
+        "CRC32_ARMV8_CRC32",
+        "DEFLATE_SLIDE_HASH_NEON",
+        "HAVE_SYS_TYPES_H",
+        "HAVE_STDINT_H",
+        "HAVE_STDDEF_H",
+    ],
+    ":linux_x86_64": [
+        "INFLATE_CHUNK_SIMD_SSE2",
+        "ADLER32_SIMD_SSSE3",
+        "INFLATE_CHUNK_READ_64LE",
+        "CRC32_SIMD_SSE42_PCLMUL",
+        "DEFLATE_SLIDE_HASH_SSE2",
+        "X86_NOT_WINDOWS",
+        "HAVE_SYS_TYPES_H",
+        "HAVE_STDINT_H",
+        "HAVE_STDDEF_H",
+    ],
+    ":osx_apple": [
+        "ARMV8_OS_MACOS",
+        "INFLATE_CHUNK_SIMD_NEON",
+        "ADLER32_SIMD_NEON",
+        "INFLATE_CHUNK_READ_64LE",
+        "CRC32_ARMV8_CRC32",
+        "DEFLATE_SLIDE_HASH_NEON",
+        "HAVE_SYS_TYPES_H",
+        "HAVE_STDINT_H",
+        "HAVE_STDDEF_H",
+    ],
+    ":osx_intel": [
+        "INFLATE_CHUNK_SIMD_SSE2",
+        "ADLER32_SIMD_SSSE3",
+        "INFLATE_CHUNK_READ_64LE",
+        "CRC32_SIMD_SSE42_PCLMUL",
+        "DEFLATE_SLIDE_HASH_SSE2",
+        "X86_NOT_WINDOWS",
+        "HAVE_SYS_TYPES_H",
+        "HAVE_STDINT_H",
+        "HAVE_STDDEF_H",
+    ],
+    ":windows_x86_64": [
+        "_CRT_SECURE_NO_DEPRECATE",
+        "_CRT_NONSTDC_NO_DEPRECATE",
+        "INFLATE_CHUNK_SIMD_SSE2",
+        "ADLER32_SIMD_SSSE3",
+        "INFLATE_CHUNK_READ_64LE",
+        "CRC32_SIMD_SSE42_PCLMUL",
+        "DEFLATE_SLIDE_HASH_SSE2",
+        "HAVE_STDINT_H",
+        "HAVE_STDDEF_H",
+    ],
+})
+
+ZLIB_COPTS = select({
+    ":linux_x86_64": [
+        "-pthread",
+        "-msse4.2",
+        "-mpclmul",
+        "-mavx512f",
+        "-mvpclmulqdq",
+    ],
+    ":osx_apple": [],  # No specific copts for osx_apple
+    ":osx_intel": [
+        "-pthread",
+        "-msse4.2",
+        "-mpclmul",
+        "-mavx512f",
+        "-mvpclmulqdq",
+    ],
+    ":windows_x86_64": [
+        "-msse4.2",
+        "-mpclmul",
+        "-mavx512f",
+        "-mvpclmulqdq",
+    ],
+    "//conditions:default": [],  # No default copts
+})
+
+cc_library(
+    name = "zlib_hdrs",
+    hdrs = [
+        "zconf.h",
+        "zlib.h",
+    ],
+    includes = ["."],
+    visibility = ["//visibility:public"],
+)
+
+cc_library(
+    name = "zlibstatic",
+    srcs = glob(
+        [
+            "*.h",
+            "*.c",
+            "contrib/optimizations/*.c",
+            "contrib/optimizations/*.h",
+        ],
+        exclude = [
+            "contrib/optimizations/inflate.c",
+            "contrib/tests/*.cc",
+            "examples/*.c",
+            "test/*.c",
+        ],
+    ),
+    copts = ZLIB_COPTS,
+    includes = ["."],
+    local_defines = ZLIB_DEFINES,
+    visibility = ["//visibility:public"],
+    deps = [":zlib_hdrs"],
+)
+
+alias(
+    name = "zlib",
+    actual = ":zlibstatic",
+)
+
+cc_binary(
+    name = "zlibshared",
+    srcs = glob(
+        [
+            "*.h",
+            "*.c",
+            "contrib/optimizations/*.c",
+            "contrib/optimizations/*.h",
+        ],
+        exclude = [
+            "contrib/optimizations/inflate.c",
+            "contrib/tests/*.cc",
+            "examples/*.c",
+            "test/*.c",
+        ],
+    ),
+    copts = ZLIB_COPTS,
+    includes = ["."],
+    linkshared = True,  # Create a shared library (DLL)
+    local_defines = ZLIB_DEFINES,
+    visibility = ["//visibility:public"],
+    deps = [":zlib_hdrs"],
+)
+
+cc_test(
+    name = "zlib_unittests",
+    srcs = [
+        "contrib/tests/infcover.cc",
+        "contrib/tests/infcover.h",
+        "contrib/tests/standalone_test_runner.cc",
+        "contrib/tests/utils_unittest.cc",
+        "google/compression_utils_portable.cc",
+    ] + glob(["google/*.h"]),
+    defines = ["CMAKE_STANDALONE_UNITTESTS"],
+    includes = ["google"],
+    deps = [
+        ":zlibstatic",
+        "@com_google_googletest//:gtest_main",
+    ],
+)
