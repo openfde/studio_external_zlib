@@ -12,10 +12,14 @@
                      Avoid some compiler warnings for input and output buffers
  */
 
+<<<<<<< HEAD   (c2469f [zlib][intel] Implement QAT hardware acceleration code path)
 #if defined(_WIN32) && !defined(_CRT_NONSTDC_NO_DEPRECATE)
 #  define _CRT_NONSTDC_NO_DEPRECATE
 #endif
 
+||||||| BASE
+=======
+>>>>>>> BRANCH (10e30a Merge "Fix include for clang-19" into emu-dev)
 #include <stdio.h>
 #include <string.h>
 #include <assert.h>

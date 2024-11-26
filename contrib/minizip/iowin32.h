@@ -18,10 +18,18 @@
 extern "C" {
 #endif
 
+<<<<<<< HEAD   (c2469f [zlib][intel] Implement QAT hardware acceleration code path)
 void fill_win32_filefunc(zlib_filefunc_def* pzlib_filefunc_def);
 void fill_win32_filefunc64(zlib_filefunc64_def* pzlib_filefunc_def);
 void fill_win32_filefunc64A(zlib_filefunc64_def* pzlib_filefunc_def);
 void fill_win32_filefunc64W(zlib_filefunc64_def* pzlib_filefunc_def);
+||||||| BASE
+=======
+void fill_win32_filefunc OF((zlib_filefunc_def* pzlib_filefunc_def));
+void fill_win32_filefunc64 OF((zlib_filefunc64_def* pzlib_filefunc_def));
+void fill_win32_filefunc64A OF((zlib_filefunc64_def* pzlib_filefunc_def));
+void fill_win32_filefunc64W OF((zlib_filefunc64_def* pzlib_filefunc_def));
+>>>>>>> BRANCH (10e30a Merge "Fix include for clang-19" into emu-dev)
 
 #ifdef __cplusplus
 }
