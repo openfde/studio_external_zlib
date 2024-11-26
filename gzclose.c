@@ -8,7 +8,14 @@
 /* gzclose() is in a separate file so that it is linked in only if it is used.
    That way the other gzclose functions can be used instead to avoid linking in
    unneeded compression or decompression routines. */
+<<<<<<< HEAD   (c2469f [zlib][intel] Implement QAT hardware acceleration code path)
 int ZEXPORT gzclose(gzFile file) {
+||||||| BASE
+=======
+int ZEXPORT gzclose(file)
+    gzFile file;
+{
+>>>>>>> BRANCH (10e30a Merge "Fix include for clang-19" into emu-dev)
 #ifndef NO_GZCOMPRESS
     gz_statep state;
 

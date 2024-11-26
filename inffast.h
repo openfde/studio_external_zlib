@@ -8,6 +8,7 @@
    subject to change. Applications should only use zlib.h.
  */
 
+<<<<<<< HEAD   (c2469f [zlib][intel] Implement QAT hardware acceleration code path)
 /* INFLATE_FAST_MIN_INPUT: the minimum number of input bytes needed so that
    we can safely call inflate_fast() with only one up-front bounds check. One
    length/distance code pair (15 bits for the length code, 5 bits for length
@@ -24,3 +25,7 @@
 #define INFLATE_FAST_MIN_OUTPUT 258
 
 void ZLIB_INTERNAL inflate_fast(z_streamp strm, unsigned start);
+||||||| BASE
+=======
+void ZLIB_INTERNAL inflate_fast OF((z_streamp strm, unsigned start));
+>>>>>>> BRANCH (10e30a Merge "Fix include for clang-19" into emu-dev)
