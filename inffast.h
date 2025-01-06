@@ -8,6 +8,7 @@
    subject to change. Applications should only use zlib.h.
  */
 
+<<<<<<< HEAD   (82a5fe Cleanups from stricter span usage of size_t: third_party/zli)
 /* INFLATE_FAST_MIN_INPUT: the minimum number of input bytes needed so that
    we can safely call inflate_fast() with only one up-front bounds check. One
    length/distance code pair (15 bits for the length code, 5 bits for length
@@ -24,3 +25,7 @@
 #define INFLATE_FAST_MIN_OUTPUT 258
 
 void ZLIB_INTERNAL inflate_fast(z_streamp strm, unsigned start);
+||||||| BASE
+=======
+void ZLIB_INTERNAL inflate_fast OF((z_streamp strm, unsigned start));
+>>>>>>> BRANCH (a25229 Merge "Allow implicit-function-declaration" into emu-master-)

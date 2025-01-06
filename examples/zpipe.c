@@ -12,10 +12,14 @@
                      Avoid some compiler warnings for input and output buffers
  */
 
+<<<<<<< HEAD   (82a5fe Cleanups from stricter span usage of size_t: third_party/zli)
 #if defined(_WIN32) && !defined(_CRT_NONSTDC_NO_DEPRECATE)
 #  define _CRT_NONSTDC_NO_DEPRECATE
 #endif
 
+||||||| BASE
+=======
+>>>>>>> BRANCH (a25229 Merge "Allow implicit-function-declaration" into emu-master-)
 #include <stdio.h>
 #include <string.h>
 #include <assert.h>

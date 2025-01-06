@@ -18,10 +18,18 @@
 extern "C" {
 #endif
 
+<<<<<<< HEAD   (82a5fe Cleanups from stricter span usage of size_t: third_party/zli)
 void fill_win32_filefunc(zlib_filefunc_def* pzlib_filefunc_def);
 void fill_win32_filefunc64(zlib_filefunc64_def* pzlib_filefunc_def);
 void fill_win32_filefunc64A(zlib_filefunc64_def* pzlib_filefunc_def);
 void fill_win32_filefunc64W(zlib_filefunc64_def* pzlib_filefunc_def);
+||||||| BASE
+=======
+void fill_win32_filefunc OF((zlib_filefunc_def* pzlib_filefunc_def));
+void fill_win32_filefunc64 OF((zlib_filefunc64_def* pzlib_filefunc_def));
+void fill_win32_filefunc64A OF((zlib_filefunc64_def* pzlib_filefunc_def));
+void fill_win32_filefunc64W OF((zlib_filefunc64_def* pzlib_filefunc_def));
+>>>>>>> BRANCH (a25229 Merge "Allow implicit-function-declaration" into emu-master-)
 
 #ifdef __cplusplus
 }
