@@ -33,6 +33,24 @@
       "message": "libz is in the NDK, so this seems weird?",
       "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f2ac2788_1baa38b3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3512461
+      },
+      "writtenOn": "2025-01-15T09:08:02Z",
+      "side": 1,
+      "message": "Are you saying this change shouldn\u0027t be needed or this has to be done in a different way?\n\nI had to make this change to get ag/31141672 build, but I don\u0027t know the dos and donts of `min_sdk_version`. Can you please suggest a way forward?",
+      "parentUuid": "d32ef7a2_7b3de4ef",
+      "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
