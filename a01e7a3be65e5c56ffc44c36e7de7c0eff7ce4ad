@@ -51,6 +51,24 @@
       "parentUuid": "d32ef7a2_7b3de4ef",
       "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "cb68b5d3_c53b3f85",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3534717
+      },
+      "writtenOn": "2025-01-16T16:55:54Z",
+      "side": 1,
+      "message": "@enh@google.com libz comes from libgrpcio_sys, is it ok to keep the change as it is?",
+      "parentUuid": "f2ac2788_1baa38b3",
+      "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
