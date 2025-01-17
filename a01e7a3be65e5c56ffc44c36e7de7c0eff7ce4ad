@@ -140,6 +140,24 @@
       "message": "For the record, this isn\u0027t a correct patch. We shouldn\u0027t need this, and instead fix the (potential) bug in the build system. However, if it will take long and the author is chased by an urgent schedule, I personally think it\u0027s okay to have this \"temporarily\" (thus +1\u0027ed) as the side effect of this patch is not negative. I don\u0027t think anything will break because of this.",
       "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "7f762839_e686616a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-01-17T16:39:27Z",
+      "side": 1,
+      "message": "sgtm. just make sure someone\u0027s filed a bug for the cleanup (and added a code comment next to the hack) before submitting this...",
+      "parentUuid": "25e47499_74a28bea",
+      "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
