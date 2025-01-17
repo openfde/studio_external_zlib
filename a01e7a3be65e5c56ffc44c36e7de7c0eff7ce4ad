@@ -105,6 +105,24 @@
       "parentUuid": "cf49bb66_ada98763",
       "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e5b15d3f_0d1cff06",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 3534717
+      },
+      "writtenOn": "2025-01-17T12:23:52Z",
+      "side": 1,
+      "message": "Given the exchange on the chat (it is confirmed that this change is needed for us to deliver) and the urgency, can we please merge the change?",
+      "parentUuid": "5ef0888a_c01100bf",
+      "revId": "a01e7a3be65e5c56ffc44c36e7de7c0eff7ce4ad",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
