@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "662a725c_e1e264de",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-02-25T19:19:22Z",
+      "side": 1,
+      "message": "motomuman: are you sure you actually need this?\n\nccross: why hasn\u0027t this been needed before? zlib is an ndk library, and definitely stuff like ART uses it.",
+      "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
