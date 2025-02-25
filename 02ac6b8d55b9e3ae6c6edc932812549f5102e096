@@ -16,6 +16,24 @@
       "message": "motomuman: are you sure you actually need this?\n\nccross: why hasn\u0027t this been needed before? zlib is an ndk library, and definitely stuff like ART uses it.",
       "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "00c5912b_fbe9ce65",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2025-02-25T20:00:32Z",
+      "side": 1,
+      "message": "The `static_lib` usage of `libz` [here](https://android-review.git.corp.google.com/c/platform/external/libbpf/+/3476954/5/Android.bp#93) is using the non-NDK static variant.  If you change that to `shared_libs`, at least for the device variant, it shouldn\u0027t need this CL.",
+      "parentUuid": "662a725c_e1e264de",
+      "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
