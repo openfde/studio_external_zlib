@@ -70,6 +70,24 @@
       "parentUuid": "0fc9eaef_0739f09c",
       "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "dbe3e894_2434c4b0",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1002751
+      },
+      "writtenOn": "2025-02-26T18:48:22Z",
+      "side": 1,
+      "message": "It\u0027s getting a second dependency on static `libz` from `libelf_transitive_defaults` here: https://android-review.git.corp.google.com/c/platform/external/elfutils/+/3477150/4/Android.bp#48\n\nThat will need the same update to use `shared_libs: [\"libz\"]`.",
+      "parentUuid": "2fd61ff2_7c5c1192",
+      "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
