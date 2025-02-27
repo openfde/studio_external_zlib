@@ -88,6 +88,24 @@
       "parentUuid": "2fd61ff2_7c5c1192",
       "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ec7be88a_b650d9ad",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 207,
+      "author": {
+        "id": 1947461
+      },
+      "writtenOn": "2025-02-27T01:51:25Z",
+      "side": 1,
+      "message": "Thank you for your explanation.\nI could remove apex_available by updating libelf_transitive_defaults.\nI will abandon this CL.",
+      "parentUuid": "dbe3e894_2434c4b0",
+      "revId": "02ac6b8d55b9e3ae6c6edc932812549f5102e096",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
