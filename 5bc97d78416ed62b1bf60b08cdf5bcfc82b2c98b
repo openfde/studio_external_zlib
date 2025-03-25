@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "8cd74303_85c5a0e7",
+        "filename": "Android.bp",
+        "patchSetId": 3
+      },
+      "lineNbr": 203,
+      "author": {
+        "id": 1003224
+      },
+      "writtenOn": "2025-03-25T20:26:31Z",
+      "side": 1,
+      "message": "(normally i\u0027d say `|sort`, but since this is a cherrypick...)",
+      "revId": "5bc97d78416ed62b1bf60b08cdf5bcfc82b2c98b",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
